@@ -1,4 +1,4 @@
-# Estacionamento Anita — PWA
+# Parking & Car Wash PWA
 
 Offline-first Progressive Web App that replaced a 15-tab manual spreadsheet for a small parking lot and car wash business.
 
@@ -78,7 +78,7 @@ The app's reconciliation tab surfaces any row where the app's calculated total d
 
 The app is intentionally built for one specific business. To adapt it:
 
-- Change the business name: search for `Anita` in `index.html`
+- Change the business name: update the title and branding strings in `index.html`
 - Change payment columns: edit the `PAYMENT_COLS` array and the corresponding UI section
 - Change car wash services: edit the `SERVICES` array
 
