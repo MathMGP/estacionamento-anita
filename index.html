@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1620">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Anita">
+<title>Anita — Estacionamento</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkVzdGFjaW9uYW1lbnRvIEFuaXRhIEdhcmliYWxkaSIsICJzaG9ydF9uYW1lIjogIkFuaXRhIiwgInN0YXJ0X3VybCI6ICIuIiwgInNjb3BlIjogIi4iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwgImJhY2tncm91bmRfY29sb3IiOiAiIzBmMTYyMCIsICJ0aGVtZV9jb2xvciI6ICIjMGYxNjIwIiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBSUFBQURkdnZ0UUFBQUhpRWxFUVZSNG5PM2RTV3diVlJ6SDhUZExiTWNoY1p5bGpWdmFTK011RVBhbHBWQVFpRVVna0VBcTJ3V3BBZzRjRUxROXNWUkNnbkpDYWpsdzRJSVF5NjBjV0U5SVBRQXBpMENvcEl2VXRBMVFTbEpvR3BvMmNSTGJnOXlncUVKUU9mbjd6Yng1OC8wb3Q0NW4zUC84L0IrL2VTOFQ1K0pMYmxiQVF2bEJFQ3o0eFlCTENTQkJnQ0JDZ0NCQ2dDQkNnQ0RpSzhVb0RBdEhCNElJQVlLSXp4VU1FblFnaUJBZ2lEQUtnd2dkQ0NJK2Q0RWdRUWVDQ0FHQ0NBR0NDQUdDaUs5WTBnb0JPaEJFQ0JCRUNCQkVDQkJFQ0JCRW1FeUZDQjBJSWdRSUlpeHBSY0tXYy9TKy9JV3kydUMyRFNvK25NTEtHNVR4ckE5TmZNTmtkSUFTbTVzWUpja3ByRnluRE5QNzhwZFJ2d1Z6RFc2N1NabkV1RkVZNllsWGZRenFRS2FWeG5DRFpyUWlVem9RNllscHhhTHZRSVlVSXI0R0kyMUZFWGNnMGhQM0dqcUY0dHFvanQzN3lsZFJIZG8rZ3kvZW1Ld09SSHJzcUdjMEFTSTkxbFExZ2dDUkhwdHFHM2FBU0k5bEZUYmxQaEJpeXVrcFhoL2F3WXF2OUlkMnJJUTc5T0o2MnpvUTZRbFRhTlhtRW9ZNEJJajJFNzV3YXU3V0h2T3IrWWYwUktWV2VjMG5sMHNZUkFnUVJGemRGN0RpZG9idVVUcFhmNDNubHc0RUVRSUVnd05VM0w1SDYvNFIrVm1nQTBHRUFFSEV3cWUwQnRYS3Q5dHViOENPbkJybHVJN3JPYTduK2luSFQ3bE5LUytkOVZKWnI3bTFxU1dYYXV0SzVSWTFkeS9QRm5yZHByUXlscmF6N0d1ODlMNzZ0WXExb0VhcGFsQXBLNlVxVXhNWDJOYngvRnp4dXE0cjc4aXZYbTlna29xdmZuM29lUzIvZmhPL3AzT1lLYWlVeHc3dUdUdTR4Mjl1WFhyYlk0dlgzdTk0R2orY0M2RHBSUE1kcU1IS2srTS9mL3JHM3RjM2pRL3RWUWxBZ0xRb25UeDI0SzJ0STk5OHFHeEhnSFFKS3VXaGozYisvT2tieW1vRVNLL2gvbDIvN1g1WDJZdkgvR3AzN1BPMzBybEZYVmZmcFd6OEdrMEhDc1BSajNkT2pZMG9HeEdnTUZTblMwTWZ2NjVzcEhOSks4NHpkbkRQcVFPUkxvMWlTV3ZjRGZmdlV0WXg2MjVweURJZFM2N1krdjcvelJ3RjFVcTFNaE5VeXRXWjZlcjBSSGx5ZkdaOHRIVHkyUGpRVDM4ZCthRTZYWnJ2NFU0Zi9iRTBlanpUc1VSWmhGSFlmM0djMmVrdGIzWTZvbGtwMVRuM2o0VU5qMVJLWjA5ODk4bHZ1OSs1OEFUWnZ3WEJIOTkvdHV5T0oxUTBHSVVadzh1MEZEWThmUGt6Yjdjc1hUbXZGNTQrL0lPeUM2T3doVXZsdXRjOHZxTmw2YXI2WHpMeCsrRHMzTDQxWEFaaEVsNDZXM3owSlMrZHJYUDdhbmxtWXZpd2lvS21FMDBIa2tybmV4YXZlNkQrN1NlR2p5aUxFS0FHV0hUZHZmVnZYSjRjVnhheGNFbHIrTkw1bm5TK1orclVjRDBiVjBwblZDVDBuR2c2VUdPazJ4Zlh1V1Y1TXFJQTZVR0FHc1BMdE5TNVpWQ2VWaFloUUkxUktkVjdSOUZOWlpSRkNGQmpUUDc1UzUxYmVxbmFqVzFyRUtBR21CdzVPak0rV3VmR2ZyWk5XWVFBTmNESWZCYlBaN3FXS1lzd21TbzFNWExreEhlZjFMOTlwbnU1aWdiRGVQUE1uQjA3OU42Mm9GcXBjM3MvMjViSkY1UkZ1SVF0M09TSm9mMXZQbDBhUFY3L1MzSzkxODZ1RmJHR3o5clRCWmcrL2Vkdy82N2gvZy9tTzdYZXZpcTZ2dytwWjhZaDBTc1NMNlQyWUlYYVl4V3FNMU9WcVhQTEVjK2NtdjdyeE9RZnY1ejlkZitaWXdlQ2FuVyt1L1N6dVk2K1c1UmRFdjF3aGRMbzhXOWV1RFcwd3kyKy9qN1hUNm1JYURyUmpNSkM0bWR6UFRjOXBLTEVLQ3pPbHQzMXBOL2NxcXpES0N3TTdhdldMYnJtSG1VakFxUmRPdCt6NHNIbkxSdTl6eUZBZXFYYU9sZHZlczNLaTljc0FxUlJwbVBKbXNkM1pEcVhLbnR4SDBpWDl0VTNyTmo0bk1XOVp4WnJvaHV2cWFWOStkMVBkVjExcHpLS25qWFJkS0NHVnJPNXRXZjl4cDRiTjliL20ySnhSNEFhd0V0bjIxWmMwOWwzUy83U20xMi9TU1VKQWJxZzJyUHFYY2Z6SGEvSmJVcDdxV1l2ay9VenJYNUxydW1pamxTdU85TlJ5SFF2ejNRdWM5eUVEa2NTSGFEL2Zid0w2cGJRencwYWhjblU1QWgwN0RUUnl6a1NKZEN6V3k1aEVHRkphMklFV3ZaS0I0SUlBWUlJbzdEa0NIVHNsQTRFRVFJRUVRSUVFUUlFRVFJRUVRSUVFWmEwSmtiQU1CN200UklHRVpaekpFV2daN2QwSUlnUUlJZ3dtWm9jZ1k2ZDBvRWdRb0Fnd3BMV3hBaTA3SlVPQkJFTGZ6UFZjYjIxMjNkSC9TNlNnZzRFRVlieHlSSG8yQ2tkQ0NJRUNDSUVDQ0xNeGlkRkVMc090Ry9yWmZwMkRrUE9CVXRha3lIUTlSZ2Z2Z05CaEFEQjRBRHQyOUtuZGYrSS9DelFnU0JDZ0NEaW5ydEJvUEZuMzVaTFplOFFJdWZxci9IODBvRWdRb0JnZklDNGlrVWxoTXE3bXI4Qy9mT3pielBmaE1KV3E3bitNOHNsRENMaEJZZ21GS2JRcXUza2w2eFVJZXJic1QvTXd5WFR3T1pMUWpzV2x6REVLa0JoZmppU2FTRGNDa2ZRZ2NpUVRiV041aEpHaHF5cGFtVGZnY2lRSGZWMDhvV2lpazdmemdNUkh0MGFBOCt1aWVyUWJtTC81OVlZaUxTR0VYZWdPYlNpbUg3OFRMa1BaRUl0NG1YQWpJcVowb0htMElyaUVoMnpPcENaMVRIUWdHSDFNYTREblk5dVpHeHU1amo1UXE4eVh0L09neXFSQnA1ZHJjd1dqd0FsS2t3RHhvZm1mRTU3M0FJRW8vQ1lYOWcxQ2tPOEVDQ0k4SlJXaU5DQklFS0FJRUtBSUVLQUlFS0FJTUpUV2lGQ0I0SUlBWUlJQVlJSUFZSUlmMndGSW5RZ2lEQ1pDaEU2RUVRSUVFUlkwZ29ST2hCRUNCQkVHSVZCaEE0RUVRSUVFUUlFRVFJRUVRSUVKZkUzcW5sVGE2cVp6ZTRBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55In0sIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBSUFBQUI3R2tPdEFBQVU1a2xFUVZSNG5PM2RlWXhkVjMzQThiZmNtVGVlc1ozeDJQR2VCZTl4SEFTbWtJM1FnQXBFa2Jxb2FXaWdVS3EyaUpiK3dmWkhFUUcxaGJCSmhTNEkya3FvRktvV1NpQjBnUWdRQ1NJUWdrSktTYkRkVkhhQ25jU0p0M2lKdDFuZnE2YUZRSUx0MmQ2NzU5NzMrM3orU0p6SThqczV1ZWQ4Mzduemx1cnF6UytwQUJCUDFtcTFVbzhCZ0FScUtSNFVnUFFFQUNBb0FRQUlTZ0FBZ2hJQWdLQUVBQ0FvQVFBSVNnQUFnaElBZ0tBRUFDQW9BUUFJU2dBQWdoSUFnS0FFQUNBb0FRQUlTZ0FBZ3NvcUZWOElBeENSRXdCQVVBSUFFSlFBQUFRbEFBQkJDUUJBVUFJQUVKUUFBQVNWZVJzQVFFeE9BQUJCQ1FCQVVBSUFFSlFBQUFRbEFBQkJDUUJBVUFJQUVKUUFBQVRsQzJFQWduSUNBQWhLQUFDQ0VnQ0FvQVFBSUtpc2xYb0VBQ1RoQkFBUWxBQUFCQ1VBQUVFSkFFQlFBZ0FRbEFBQUJDVUFBRUVKQUVCUUFnQVFsQUFBQkNVQUFFRmxsWlpQQXdLSXlBa0FJQ2dCQUFoS0FBQ0NFZ0NBb0FRQUlDZ0JBQWhLQUFDQ0VnQ0FvQVFBSUNnQkFBaEtBQUNDRWdDQW9BUUFJQ2dCQUFoS0FBQ0NFZ0NBb0xKS3hSZkNBRVRrQkFBUWxBQUFCQ1VBQUVFSkFFQlFBZ0FRbEFBQUJDVUFBRUZsM2dZQUVKTVRBRUJRbWZjQkE4VGtCQUFRVkpaNkFPUm4zWHUvWmJxWmpsM3Z2c1pFUlZCZHNlSEsxR09nL2V6MXRKMHFkQjhCNkJKMmZIS21CMTFBQUVyTXBrOUJpRUZKQ1VENTJQY3BMQ1VvbCtxS0RWZWtIZ1BUc3U2OTN6WlRsTVd1ZDc4NDlSQ1ltZ0NVZ0syZmtwS0JnaE9BNHJMdjB6V1VvSmdFb0locy9YUWxHU2dhQVNnV1d6OWRUd2FLUXdDS3d0WlBLREpRQkFLUW5xMmZzR1FnTFFGSXlkWVBNcENRVHdOTnh1NFAxa0phVGdBSjJQcmhqTndSeXBrQTVNcldEMU9TZ2R5NEJaUWZ1ejlZS1lVaUFEbXgrNFAxVWpSdUFYV2NyUjltemUyZ2puSUM2Q3k3UDFoQmhTVUFIV1QzQit1b3lOd0M2Z2hiUDdTZDIwRnRWMTJ4L3ZMMi82bXhyYnZsN3RSRGdPNjA2MTFYcHg1Q1YzRUxxTTNzL3RBNTFsZDdDVUE3dVRxaDA2eXlOaEtBdG5GZFFqNnN0WFlSZ1Bad1JVS2VyTGkyRUlBMmNDMUMvcXk3dVJPQXVYSVZRaXBXM3h3SndKeTQvaUF0YTNBdUJHRDJYSGxRQkZiaXJBbkFMTG5tb0Rpc3g5a1JnTmx3dFVIUldKV3pJQUF6NWpxRFlySTJaMG9BQUlJU2dKbnhGQU9LekFxZEVRR1lBZGNXRko5MU9uMENNRjJ1S2lnTHEzV2FzdFowZnlkQWFkalpwcU82ZlAyTHB2VWJZMXQveTNkU0R3R1ltWjN2dXNxVW5adGJRRk96KzBNWldibFRFb0FwdUlhZ3ZLemZjeE1BZ0tBRTRGdzhmWUN5czRyUFFRQUFnaEtBcy9MRUFicUR0WHcyQW5CbXJoam9KbGIwR1FrQVFGRFY1ZXU4RWV6WjFyL1AyNzZnQysyODJWdkRuc0VKQUNBb0FYZzJULytoVzFuZHp5SUFBRUVKd0RONGdnRGR6UnIvV1FJQUVKUUEvSlNuQmhDQmxmNDBBUUFJcXJwODNRdFRqNkVRMXIvdm50UkRBUEt6OCtZclRiY1RBRUJRQWdBUWxBQk1jdjhIb2xudnJxOEFBSVRsQk9DSkFBUzFQdndoUUFBQWdoSUFnS0NpQjhBWkVDSmJIL3N1VVBRQUFJUWxBQUJCaFE1QThOTWZVSW05RDRRT0FFQmtBZ0FRbEFBQUJCVTNBSkZ2L0FFL0sreHVFRGNBQU1GbGxWWXI5UmdvbjRQZi84ckRYL2hRcFhTcTFaLzh2VnFwMXFyVjJ1U3ZhdlZxclQ3NWovWEpYMVRyV2EzZVU2MW4xYXkzVnUrcFpiM1ZudDU2VDZQYTA2ajM5TlY2NTlWNzU5VWI4K3A5OCt1Ti9temVndnE4QlZuL3dwNkJ3VnBQSS9WL0huUFFpcmdUWnFrSEFBa1dlV3Z5RjgzMnJ2aGFUNk5uL2xEdndzVTlDNVkwQnBjMkZpMXZESzNzVzd5NmIyamwwK0dCUWhFQWFJL20yTWpJa1NkR2pqenhySDlmNjJuTVcvYWMrYXMyTHJqb3NvWHJYdEF6TUdqR0tZanE4clcvVUlsbi9mdS9tM29JNVZiV1cwREpWYXNMTHJ4MDBTVlhMOXI4NHI3RnExT1BobWZZK2M0cktzRmtFZTk3UVNxdDF2RTkyNDd2MmZiSVYvNXUvZ1dibDczb1Y0WXV1OVlQRHdxaVZRbkhMU0JJNDhTak8wNDh1bVBQN1I4N2YrdDFLNjY1cVdmQmtQOFQ1TXpMUUNHbDhkUEhuN2o3MWg5OCtEV1AzUDd4c1pOSC9jOGdUd0lBNlRYSFJpWXo4T2V2M3Z1TmYyeE5qS2NlRGxFSUFCUkZjM1Q0c2EvLy9ROC8rdnZIZHorUWVpeUVJQUJRTEtjUDd0bnhpYmY4Nk44KzBod2JTVDBXdWx6RUFHendHbEFLcnRVNmNPOS9iUCtiTncwZmVqVDFVQUxaRUc5bmlCZ0FLSVZUK3gvZTlyRTNQbm4vSGFrSFF0Y1NBQ2l1aWRIVHV6NTN5OTQ3UDUxNklIUW5BWUNpZSt5T1QvN29Yei9jYWpaVEQ0UnVJd0JRQWdlKzk2V2QvL1J1cnhDbHZRUUF5dUhJZzkvWitkay9helVuVWcrRTdpRUFVQnBIZG56N29Wcy9FUE9UNittRUxPUW5JRUZaUGZuQUhmWEd2T2Y4MnR0VEQ2UmJ0U3FST0FGQXlSejQzcGYyM1gxcjZsSFFEUVFBeXVlUnIvenRzWjNmU3owS1NrOEFvSHhhemViT3o3NW4rTkJqcVFkQ3VRa0FsTkxFOElsZC8vSWVMd3hsTGdRQXl1cms0enYzM3ZtcDFLT2d4QVFBU3V6eHUvNzV4S003VW8rQ3NoSUFLTEZXcy9uUTV6L2dSaEN6SXdCUWJzT0hIdHYzM1MrbUhnV2xsQVY3M3dOMG9iMTNmdnI4cmRkbDh4YWtIa2o1dFNxaE9BRkE2VTBNbjloN3h6K2tIZ1hsSXdEUURmYmYrKytqUncra0hnVWxJd0RRRFZvVDQvdnUrVUxxVVZBeUFnQmQ0c0I5WDU0WVBaMTZGSlJKbG5vQU1MVWxXMSs1OW9aM3pHYW1XcE1tZjdUMy83OW9OVnZOaWNtUDFHODFtK05qcllteC8vdnJlSE5zdURrMjBod2RuaGdibmhnK09URjhZdnowaWZHVFI4ZE9IUnQ3NnRESXNZTmpKdzRYLzBPWUo0WlBIcnp2OXVWWDNaQjZJSlNHQU5EVnFwTisvTXM1L0RITjhkSGhnNCtlMnZmUThVZTJIOTk5LytrRGV5cUZ0UCtlMndTQTZSTUFtRm90NisxZnNiWi94ZG9sejMvRjVFdnZEejkrWlB0ZEIrNzdjdEUram0zNDhPTW5IbnR3L3VwTnFRZENPZmhDR0ppeHZxR1ZLNjY1YWNVMU54MTc2RC8zM3ZucDQ3c2ZLTTRrUHZuQW5RSXdCNjFLSkg0SURMTjMzdG9YYkg3RFgyMTgvWWY2aGxZV1pCNFAvL0FieGY5eEJRVWhBREJYZ3h0ZWRObWJQN25pNmhzclAvbDVRMEtqVHgwNnZ1ZUhxVWRCT1FnQXRHTWhaYjBYWHYrbWphOTdmNzNSbjN4Q2orNjhOL1VRS0FjQmdMWVozSGpGNWpkK3RIZmhrclJ6ZXZ6aEg2UWRBR1VoQU5CTy9jdldiSDdEWDZkdHdJbTkvOU1jRzBrNEFNcENBS0ROR2tNckx2bTlqMlQ5QzFQTmJHdGkzSThCbUE0QmdQYnJXM0xCK3B2K3BGcEx0cjZPNy9aellLWW1BTkFSQzlkdVhmV3kzMGsxdWFmMlA1enFvU21SekF1R29VTlcvdUpyanV6NDFzbkhkK1kvdzZmMy95ai9CKzBDclVvc1RnRFFLZFZhL2VKZmZuT1MrUjArL0xpZkF6TWxBWUFPbW4vaHBZT2Jya3d3eGExV1lUK3hqdUlRQU9pc2xTOTVUWklwSGo3MGFKTEhwVVFFQURwcndVVmI1aTI5T1A5WkhqMytaUDRQU3JrSUFIVGNrdWU5UFA5WkhoTUFwaUlBMEhHRG02N0lmNWJIamgvTy8wRXBGd0dBanV0ZnRxWm53VkRPRSswV0VGUEtmSFE0NUdCZzFjYWpEOTZUNTFTUG5UeWE1OE4xaVZhc2R3STRBVUFlQmxhdXozbWltMlBET1Q4aXBTTUFrSWZHNFBLY0o3bzFQcHJ6STFJNkFnQjVhQXd1eTNtaW0yTUN3QlFFQVBKUW43Y2c1NGx1T2dFd0ZRR0FQTlI2ZW5PZTZOYkVXTTZQU09rSUFPU3kwdXA1QjZCU1NmOE45UlNjQUVCMzNwQ3Axck9jSDVIU0VRRG96aGRsVnVzOU9UOGlwU01BMEozdnk2MDVBVEFWQVlBOGpCNDdtUE5FMXhyemNuNUVTa2NBSUErbkQrek9lYUt6ZVF0emZrUktSd0FnRDZlZTJKWHpSR2Y5QXNBVUJBQTZyamsyY3VLeEIzT2VhQ2NBcGlRQTBIRlBQZnlEMXNSNHpoUGRtL3NIVUZNNkFnQWRkM2o3Ti9PZjVjYlFpdndmbEhJUkFPaXNpWkZUaDdkOU04TG5qMUk2V2FVUzZ3c1FJR2VIL3V0ckV5T244cC8yeGlJQm1JVldKUkluQU9pZzV2alk0M2Q5SnY4cHJ0YnFmVXN1eVA5eEtSY0JnQTdhZjg5dG84Y081RC9GZmVkZjZMT0FtSklBUUtlTUhqdTQ5ODVQSlpuZmdlVnJrend1NVNJQTBCR3Q1c1N1ejkweU1YbzZ5ZnoyNS80VnhKU1JBRUJIUEhMN3g0L3ZmaURWNUM2OCtMbXBIcG9TRVFCb3YwUDNmMzNmUGJlbG10bDZvNzkvNVlaVWowNkpDQUMwMmFIN3YvN3c1eitZY0ZvWFhMU2xXck8wbVpydkRJSjIydi9kTCs3KzBrY3JyWlF2Sno5dncrVUpINTBTeVlLOTd3RTZwVGsrK3VqWFBySHY3bHVUVC9IUUpTOU9QWVRTYWxWQ2NRS0FOamo1MklNUGZmNkRwdy91U1Q2YkE2czI5QTR1VFQwS3lrRUFZRTdHVGh4NTRxN1A3THZudGxaem9naFR1WGpMUzFNUGdkSVFBSmlsa2FQN24valdady9lZDN0emZMUWdrMWl0WjB1MnZqTDFLQ2dOQVlDWkdYM3F5V003N3oyODdadkhkdDFYa0dmOVQxdTA2YXFlK1l0U2o0TFNFQUE0bDliRStNaXhBOE1IOXB3NnNQdjB2b2VQUDdKOTVNZ1RoWjJ5WlpmL2F1b2hVQ1pac0I5NkUxSnJVcVhWL1BGZm14T3RpYkhtMkdoellxdzFQdFljUFQweGNtcGk1T1RFeU9ueDRSUGpKNCtPblR3NmZ2TG82UEhEbzBmM2p4NS9NdTFyT3FkdllQV21oV3UzcGg1RnViVXFzVGdCVUFLSHZ2L1ZROS8vYXVwUkZOMnFhMStiZWdpVWpDK0VnVzdRdjJMZG9rMVhwUjVGRjJoVkl2RitjZWdHRjEzL3BrcTFtbm9VbEl3QVFPa3QyblRWd2pYUFR6MEt5a2NBb054cVdlK0YxLzloNmxGUVNnSUE1YmJ5cGEvclc3dzY5U2dvSlFHQUVwdTM5T0tWMTl5VWVoU1VsUUJBV1ZYcjJkb2IzK25MMzVrMUFZQ3l1dUFWYnhqdzNiL01nUUJBS1ExdXVIekYxVGVtSGdYbEpnQlFQbjJMVjYzN3pYZDU0VDl6SkFCUU12VkcvNGJYM2xMdm01OTZJSlNlQUVDWlZPdlpodDk2Nzd5bEY2Y2VDTjFBQUtBOHF0VzFOOTdzSXo5cEY1OEdDdVZRcmRYVy9Qb2ZMNzdzMnRRRG9Yc0lBSlJBdFZaZis2cWJGMS9tKzM1cEp3R0FvcXMzK3RlLytrL1BXLy9DMUFPaDJ3Z0FGRnJ2NE5LTnYvMkIvbVZyVWcrRUxpUUFVRnlER3k1ZmUrTTdzLzZGcVFkQ2Q4cks4bjJuRUVxMW5xMytwZCtkL0tBM1gvT1NwMWFzL2RBSkFBcG5ZT1g2TmIveERyZDk2RFFCZ0FLcDlUUld2ZXoxSzE3OHFtcXRubm9zZEQ4QmdLSVl1dlFsRjEzL1I3MkRTMU1QaENnRUFOSmJjTkdXQzY3N2d3VVhYcHA2SU1RaUFKRFNnb3VmdStyYTEzcU5QMGtJQUNSUXJXZERtNjlaZHRVTm52V1RrQUJBcnZxWHJWbnkvSmN2ZWQ3TGV4WXNOdldrSlFEUWNkVjZObi8xcHNHTlZ5N2FmUFc4OHk4eTR4U0VBRUQ3VmV0WjM1SUwrcGV0NlYvK25JSFZteFpjdUtYVzB6RFJGSTBBd096VnN0NmVoWXQ3RjU3ZnUzQko3M2xMRzR1Vzl3MnRhaXhlMlJoYzVvWDhGSjhBRUU5MVVxVTYrVzFJMVZxOVdxMVY2MWsxNjZuV3NsbzlxOVo3YWoyOXRaNitXbStqbGpWcXZYMzFSbis5TVZEdkc4ajZCdXFOZ2F4L1lUWXcyTk4vWGpad1hyM1JuL28vQm1aUEFDaUJKVnRmdWZhR2Q2UWVCWFFiWHdrSkVKUUFBQVFsQUFCQkNRQkFVRm1sRXVzTEVBRE9yaFZxY3B3QUFJTEtZdlVPNE94YXdTYkhDUUFnS0FFQUNFb0FBSUlTQUlDZ0JBQWdxQ3pjajcwQnpxWVZhMnFjQUFDQ0VnQ0FvQVFBSUNnQkFBaEtBQUNDRWdDQW9BUUFJQ2dCQUFqS0Y4SUFCSDBubUJNQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRV1dWVnF3dlFBQTRxMWFzL2RBSkFDQW9BUUFJU2dBQWdoSUFnS0FFQUNBb0FRQUlTZ0FBZ3NwaXZlb1Y0T3hhd1NiSENRQWdLQUVBQ0VvQUFJSVNBSUNnQkFBZ0tBRUFDRW9BQUlJU0FJQ2dzbmh2ZlFBNG0xajdvUk1BUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVsUVY3MlN2QTJiVmlUWTRUQUVCUUFnQVFsQUFBQkNVQUFFRmxxUWRBS1oyLzlicnp0MTZYZWhUQW5EZ0JBQVFsQUFCQkNRQkFVTDRRQmlEb084R2NBQUNDRWdDQW9BUUFJQ2dCQUFoS0FBQ0NFZ0NBb0NJR1lNZmJMMHM5QktCd2RzVGJHU0lHQUFBQkFJakxDUUFnS0FFQUNFb0FBSUxLWW4zMEVjQlp0T0xOVE5BVHdQWjRyL2NDem1GN3lEMGhhQUFBRUFDQW9MSktLK0NOTDRCbkNya1RPZ0VBQkJVM0FOdmZ0aVgxRUlCQzJCNTFONGdiQUlEZ0JBQWdLQUVBQ0NwMEFNTGUrQU9lRm5rZkNCMEFnTWdFQUNDbzZBR0lmUG9EdHNmZUFhSUhBQ0FzQVFBSVNnQ2lud0Vock8zaDE3NEFBQVFsQUpNOEVZQm90b2QvK2k4QUFIRTVBUUFFVlIxYXRUSDFHSXJpMG85c1R6MEVJQS9iMzNhcGlYWUNBSWpMTGFDZjhxUUFJckRTbnlZQUFFRUp3RE40YWdEZHpSci9XUUlBRUpRQVBKc25DTkN0ck81bkVRQ0FvQVRnRER4TmdPNWpYZis4ck5JNnc3OEY2RGIydXAvakJIQm0yOS9xallMUVBhem9NeEtBczNMRlFIZXdsczlHQUFDQ0VvQno4Y1FCeXM0cVBnY0JBQWhLQUtiZzZRT1VsL1Y3YmdJd05kY1FsSkdWTzZYcTBNb05VLzh1S3BWTC8yS0hhWUN5MlA3V3phbUhVQUtaOTBZQTNjZk9OaDF1QVUzWE5rOG9vQ1NzMW1rU2dCbHdWVUh4V2FmVEp3QXo0OXFDSXJOQ1owUUFBSUlTZ0JuekZBT0t5ZHFjS1FHWURkY1pGSTFWT1FzQ01FdXVOaWdPNjNGMkJHRDJYSE5RQkZiaXJBbkFuTGp5SUMxcmNDNEVZSzVjZjVDSzFUZEhBdUFxaEZLeSs4K2RBTFNIYXhIeVpNVzFoUUMwalNzUzhtR3R0WXNBdEpQckVqck5LbXNqQVdnelZ5ZDBqdlhWWHRWRks5YTMrWStrVXRueWwvOXRHcUM5dHIzbEVsUGFYZ0xRUVRJQWJXSHI3eEMzZ0RySVZRdldVWkVKUUdkcEFGaEJoZVVXVUU3Y0RvSVo4ZVFwQjA0QU9YRTFnL1ZTTkFLUUh3MEFLNlZRM0FKS3dPMGdPQ05Qa25JbUFNbklBRHpOMXArRVcwREp1T0xCV2tqTENTQTlSd0hDOGpRb0xRRW9DaGtnRkZ0L0VRaEFzY2dBWGMvV1h4d0NVRVF5UUZleTlSZU5BQlNYRE5BMWJQM0ZKQUFsb0FTVWxIMi80QVNnTkdTQUVySDFsMEoxMFlwMXFjZkF6R3o1eXdkTkdjVzA3UzJiVWcrQkdSQ0FFbE1DQ3NLK1gxSUMwQ1hFZ0p6WjlMdUFBSFFuUGFEdDdQamRSd0FDVVFXbXlWNGZoQUFBQk9YVFFBR0N5bHFwUndCQUVrNEFBRUZsRlVjQWdKQ2NBQUNDRWdDQW9BUUFJQ2dCQUFoS0FBQ0NFZ0NBb0FRQUlLaXM0bzBBQUNFNUFRQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkJVVm1tMVVvOEJnQVNjQUFDQ0VnQ0FvQVFBSUNnQkFBaEtBQUNDRWdDQW9BUUFJQ2dCQUFoS0FBQ0NFZ0NBb0FRQUlLak1Kd0VCeE9RRUFCQ1VBQUFFSlFBQVFRa0FRRkJacGVMSHdBQVJPUUVBQkNVQUFFRUpBRUJRQWdBUWxBQUFCQ1VBQUVFSkFFQlFBZ0FRVk9aOVlBQXhPUUVBQkNVQUFFRUpBRUJRQWdBUWxBQUFCQ1VBQUVFSkFFQlF2aEFHSUNnbkFJQ2dCQUFnS0FFQUNFb0FBSUlTQUlDZ0JBQWdLQUVBQ0VvQUFJSVNBSUNnQkFBZ0tBRUFDRW9BQUlJU0FJQ2dCQUFnS0FFQUNFb0FBQ294L1MrNmZuaFVtTERWSEFBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XX0=">
+<style>/* Estacionamento Anita — dashboard styles (mobile-first, self-contained) */
+:root{
+  --bg:#0f1620; --bg2:#16202e; --card:#1b2736; --card2:#223044; --line:#2c3c52;
+  --txt:#e8eef6; --muted:#90a4bd; --accent:#3da9fc; --accent2:#2b7fc4;
+  --green:#2ecc71; --red:#ff5d6c; --amber:#ffb648; --violet:#a78bfa; --teal:#2dd4bf;
+  --radius:14px; --shadow:0 6px 20px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+/* iOS: any focused input <16px triggers an auto-zoom. Keep all inputs >=16px. */
+input,select,textarea{font-size:16px}
+/* iOS renders date/month/time/select as bulky native controls -> normalize size so
+   they don't overflow or overlap the grid. They still open the native picker on tap. */
+input[type=date],input[type=month],input[type=time],select{
+  -webkit-appearance:none;appearance:none;height:44px;line-height:1.2}
+/* remove number spinners for a clean look on every platform */
+input[type=number]{-webkit-appearance:none;appearance:none;-moz-appearance:textfield}
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+input[type=date]::-webkit-date-and-time-value,
+input[type=month]::-webkit-date-and-time-value{text-align:left;margin:0}
+input::-webkit-date-and-time-value{min-height:1.2em}
+select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%2390a4bd' d='M1 1l5 5 5-5'/></svg>");
+  background-repeat:no-repeat;background-position:right 11px center;padding-right:28px}
+/* Dark root so iOS rubber-band overscroll never shows white */
+html{background:#0f1620}
+html,body{margin:0;padding:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;min-height:100%;overscroll-behavior-y:none}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background:linear-gradient(160deg,#0f1620,#121b27);color:var(--txt);
+  font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%}
+h1,h2,h3{margin:0 0 .4em;font-weight:650}
+a{color:var(--accent)}
+button{font-family:inherit}
+
+/* ---------- layout ---------- */
+.app{display:flex;flex-direction:column;min-height:100vh}
+.stickytop{position:sticky;top:0;z-index:50;background:#0f1620}
+header.topbar{display:flex;align-items:center;gap:10px;
+  padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top));
+  background:rgba(15,22,32,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)}
+.topbar .brand{display:flex;flex-direction:column;gap:1px;min-width:0}
+.topbar .logo{font-weight:800;letter-spacing:.3px;font-size:17px;white-space:nowrap}
+.topbar .logo small{color:var(--accent);font-weight:700}
+.topbar .upd{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .month{margin-left:auto;display:flex;align-items:center;gap:6px}
+.topbar select,.topbar input{background:var(--card);color:var(--txt);border:1px solid var(--line);
+  border-radius:9px;padding:7px 9px;font-size:16px}
+.topbar .iconbtn{background:var(--card);border:1px solid var(--line);color:var(--txt);
+  border-radius:9px;width:38px;height:38px;font-size:17px;cursor:pointer}
+
+/* tabs */
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding:8px 10px;background:var(--bg2);
+  border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+nav.tabs button{flex:0 0 auto;background:transparent;border:1px solid transparent;color:var(--muted);
+  padding:8px 13px;border-radius:10px;font-size:14px;cursor:pointer;white-space:nowrap;font-weight:600}
+nav.tabs button.active{background:var(--accent);color:#04243d;border-color:var(--accent)}
+nav.tabs button:hover:not(.active){background:var(--card)}
+
+main{flex:1;padding:14px;max-width:1180px;width:100%;margin:0 auto}
+.view{display:none;animation:fade .18s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- cards & grid ---------- */
+.grid{display:grid;gap:12px}
+.grid.kpi{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;box-shadow:var(--shadow)}
+.card h3{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:700}
+.kpi .val{font-size:25px;font-weight:800;letter-spacing:-.5px}
+.kpi .sub{font-size:12.5px;color:var(--muted);margin-top:3px}
+.kpi .val.green{color:var(--green)} .kpi .val.red{color:var(--red)}
+.pill{display:inline-block;padding:2px 8px;border-radius:20px;font-size:12px;font-weight:700}
+.pill.up{background:rgba(46,204,113,.15);color:var(--green)}
+.pill.down{background:rgba(255,93,108,.15);color:var(--red)}
+.section-title{display:flex;align-items:center;gap:10px;margin:22px 0 10px}
+.section-title h2{font-size:18px;margin:0}
+.section-title .hint{color:var(--muted);font-size:12.5px}
+.auto-badge{font-size:10.5px;font-weight:800;color:var(--teal);border:1px solid var(--teal);
+  border-radius:6px;padding:1px 6px;letter-spacing:.5px}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.tablewrap.tall{max-height:60vh;overflow-y:auto}
+.tablewrap.tall thead th{position:sticky;top:0;z-index:2}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+thead th{background:var(--card2);color:var(--muted);text-align:right;padding:9px 10px;
+  position:sticky;top:0;font-weight:700;white-space:nowrap;border-bottom:1px solid var(--line)}
+thead th:first-child,tbody td:first-child{text-align:left}
+tbody td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--bg2);white-space:nowrap}
+tbody tr:hover{background:var(--card2)}
+tbody tr.weekend td{color:#bcd}
+tbody td.neg{color:var(--red)} tbody td.pos{color:var(--green)}
+tfoot td{padding:9px 10px;text-align:right;font-weight:800;border-top:2px solid var(--line);background:var(--card2)}
+tfoot td:first-child{text-align:left}
+.rowact{display:inline-flex;gap:6px}
+.rowact button{background:var(--card2);border:1px solid var(--line);color:var(--muted);
+  border-radius:7px;padding:3px 8px;cursor:pointer;font-size:12px}
+.rowact button.del:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.rowact button.edit:hover{background:var(--accent);color:#04243d}
+
+/* ---------- forms ---------- */
+.btn{background:var(--accent);color:#04243d;border:none;border-radius:10px;padding:9px 15px;
+  font-weight:700;font-size:14px;cursor:pointer}
+.btn:hover{background:#5cb8ff}
+.btn.ghost{background:var(--card);color:var(--txt);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--card2)}
+.btn.danger{background:var(--red);color:#fff}
+.btn.sm{padding:6px 11px;font-size:13px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.toolbar .spacer{flex:1}
+form.entry{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+form.entry label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);font-weight:600}
+form.entry input,form.entry select,form.entry textarea{background:var(--bg2);border:1px solid var(--line);
+  color:var(--txt);border-radius:8px;padding:9px;font-size:16px;width:100%;min-height:44px}
+form.entry textarea{min-height:60px}
+form.entry .full{grid-column:1/-1}
+form.entry .actions{grid-column:1/-1;display:flex;gap:8px;justify-content:flex-end}
+.calc-out{font-weight:800;color:var(--accent)}
+
+/* charts */
+.chartcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.chartcard h3{font-size:14px;color:var(--txt);margin-bottom:2px}
+.chartcard .csub{font-size:12px;color:var(--muted);margin-bottom:8px}
+svg.chart{width:100%;height:auto;display:block;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.empty{color:var(--muted);text-align:center;padding:30px;font-size:14px}
+
+/* toast & modal */
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--card2);
+  border:1px solid var(--line);color:var(--txt);padding:11px 18px;border-radius:10px;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:200;font-size:14px}
+#toast.show{opacity:1;bottom:28px}
+#toast.err{border-color:var(--red)} #toast.ok{border-color:var(--green)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;
+  justify-content:center;z-index:150;padding:16px}
+.modal.show{display:flex}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:14px;
+  max-width:520px;width:100%;padding:20px;max-height:88vh;overflow:auto}
+.note{font-size:12.5px;color:var(--muted);background:var(--bg2);border:1px solid var(--line);
+  border-radius:9px;padding:10px 12px}
+.tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--card2);color:var(--muted);font-weight:700}
+
+main{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+@media(max-width:560px){
+  main{padding:10px;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  .kpi .val{font-size:21px}
+  .topbar .logo{font-size:15px}
+  form.entry{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+}
+</style>
+</head>
+<body>
+<noscript>Este painel precisa de JavaScript habilitado.</noscript>
+<script>window.SEED={};</script>
+<script>/* ===================================================================
+   Estacionamento Anita — app logic (self-contained, offline, local-only)
+   Data lives in localStorage; CSV is the portable file you own.
+   =================================================================== */
+'use strict';
+
+/* ---------------- utilities ---------------- */
+const $  = (s,r=document)=>r.querySelector(s);
+const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const el = (t,a={},...kids)=>{const n=document.createElement(t);
+  for(const k in a){ if(k==='class')n.className=a[k]; else if(k==='html')n.innerHTML=a[k];
+    else if(k.startsWith('on'))n.addEventListener(k.slice(2),a[k]); else if(a[k]!=null)n.setAttribute(k,a[k]); }
+  for(const c of kids.flat()){ if(c==null||c===false)continue; n.append(c.nodeType?c:document.createTextNode(c)); }
+  return n;};
+const MONTHS=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const MONTHS_FULL=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const WD=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const money=v=>'R$ '+(Number(v)||0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const money0=v=>'R$ '+Math.round(Number(v)||0).toLocaleString('pt-BR');
+const pct=v=>(Number(v)||0).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';
+const num=v=>{ if(typeof v==='number')return v; if(v==null||v==='')return 0;
+  const s=String(v).replace(/[R$\s]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.'); const n=parseFloat(s); return isNaN(n)?0:n; };
+const ym=d=>String(d||'').slice(0,7);
+const todayISO=()=>new Date().toISOString().slice(0,10);
+const wdName=iso=>{ const d=new Date(iso+'T12:00:00'); return WD[d.getDay()]; };
+const isWeekend=iso=>{ const g=new Date(iso+'T12:00:00').getDay(); return g===0||g===6; };
+const uid=()=>'x'+Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
+const fmtDT=iso=>{ if(!iso)return '—'; const d=new Date(iso); if(isNaN(d))return '—';
+  return d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}); };
+const fileStamp=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}_${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}`;
+const sum=(arr,f)=>arr.reduce((a,b)=>a+(f?f(b):b||0),0);
+const round2=v=>Math.round((Number(v)||0)*100)/100;
+
+function toast(msg,kind=''){ const t=$('#toast'); t.textContent=msg; t.className='show '+kind;
+  clearTimeout(toast._t); toast._t=setTimeout(()=>t.className='',2600); }
+
+function formModal(title,fields,onSave){ // fields:[{key,label,value}]
+  const m=$('#modal'); m.innerHTML=''; const inputs={};
+  const box=el('div',{class:'box'},el('h2',{},title));
+  fields.forEach(f=>{ const inp=el('input',{value:f.value==null?'':f.value,style:'width:100%'});
+    inputs[f.key]=inp; box.append(el('label',{style:'display:block;font-size:12px;color:var(--muted);margin:8px 0 2px'},f.label),inp); });
+  box.append(el('div',{style:'display:flex;gap:8px;justify-content:flex-end;margin-top:16px'},
+    el('button',{class:'btn ghost',onclick:()=>m.classList.remove('show')},'Cancelar'),
+    el('button',{class:'btn',onclick:()=>{const o={};for(const k in inputs)o[k]=inputs[k].value;m.classList.remove('show');onSave(o);}},'Salvar')));
+  m.append(box); m.classList.add('show');
+}
+function confirmModal(title,msg,onYes,yesLabel='Confirmar',danger=true){
+  const m=$('#modal'); m.innerHTML='';
+  const box=el('div',{class:'box'},
+    el('h2',{},title), el('p',{class:'note'},msg),
+    el('div',{class:'actions',style:'display:flex;gap:8px;justify-content:flex-end;margin-top:16px'},
+      el('button',{class:'btn ghost',onclick:()=>m.classList.remove('show')},'Cancelar'),
+      el('button',{class:'btn '+(danger?'danger':''),onclick:()=>{m.classList.remove('show');onYes();}},yesLabel)));
+  m.append(box); m.classList.add('show');
+}
+
+/* ---------------- CSV ---------------- */
+function toCSV(rows,cols){
+  const esc=v=>{ v=v==null?'':String(v); return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; };
+  const head=cols.map(c=>esc(c.label||c.key)).join(';');
+  const body=rows.map(r=>cols.map(c=>esc(c.get?c.get(r):r[c.key])).join(';')).join('\n');
+  return head+'\n'+body;
+}
+function parseCSV(text){
+  text=text.replace(/^﻿/,''); const rows=[]; let i=0,field='',row=[],q=false;
+  const delim=(text.split('\n')[0].match(/;/g)||[]).length >= (text.split('\n')[0].match(/,/g)||[]).length ? ';' : ',';
+  while(i<text.length){ const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){field+='"';i++;} else q=false; } else field+=c; }
+    else { if(c==='"')q=true; else if(c===delim){row.push(field);field='';}
+      else if(c==='\n'){row.push(field);rows.push(row);row=[];field='';}
+      else if(c==='\r'){} else field+=c; } i++; }
+  if(field.length||row.length){row.push(field);rows.push(row);}
+  const head=rows.shift().map(h=>h.trim());
+  return rows.filter(r=>r.some(x=>x!=='')).map(r=>{const o={};head.forEach((h,k)=>o[h]=r[k]!=null?r[k].trim():'');return o;});
+}
+function download(name,text,type='text/csv;charset=utf-8'){
+  const blob=new Blob(['﻿'+text],{type}); const url=URL.createObjectURL(blob);
+  const a=el('a',{href:url,download:name}); document.body.append(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+function pickFile(accept,cb){
+  // Keep the input attached until the file is actually read — removing it on a timer
+  // breaks selection when the user takes a moment in the native file dialog.
+  const inp=el('input',{type:'file',accept,style:'position:fixed;left:-9999px;opacity:0'});
+  const cleanup=()=>{ if(inp.parentNode)inp.remove(); window.removeEventListener('focus',onFocus,true); };
+  function onFocus(){ setTimeout(()=>{ if(!inp.files||!inp.files.length)cleanup(); },800); } // dialog cancelled
+  inp.addEventListener('change',e=>{ const f=e.target.files&&e.target.files[0];
+    if(!f){ cleanup(); return; }
+    const rd=new FileReader();
+    rd.onload=()=>{ try{ cb(rd.result,f.name); } finally{ cleanup(); } };
+    rd.onerror=()=>{ toast('Erro ao ler o arquivo','err'); cleanup(); };
+    rd.readAsText(f,'utf-8'); });
+  window.addEventListener('focus',onFocus,true);
+  document.body.append(inp); inp.click();
+}
+function stripBOM(s){ return typeof s==='string'?s.replace(/^﻿/,''):s; }
+
+/* ===================================================================
+   STORE — localStorage backed; seeds from window.SEED on first run
+   =================================================================== */
+const KEY='anita_db_v1';
+const DB={ daily:[],caixa:[],washes:[],plates:[],payroll:[],vt:[],invest:[],obra:[],monthly:[],washPrices:[],employees:[], meta:{} };
+// Cadastro de funcionários: valores predefinidos (editáveis) -> ao lançar você só põe os dias.
+function buildEmployees(){ const e={};                 // salário FIXO mensal + VT por dia (mais recentes)
+  (DB.payroll||[]).forEach(p=>{ if(!p.nome)return; e[p.nome]=e[p.nome]||{nome:p.nome,salario:0,vt_dia:0};
+    if(p.rs_mes)e[p.nome].salario=p.rs_mes; });
+  (DB.vt||[]).forEach(v=>{ if(!v.nome)return; e[v.nome]=e[v.nome]||{nome:v.nome,salario:0,vt_dia:0};
+    if(v.rs_dia)e[v.nome].vt_dia=v.rs_dia; });
+  return Object.values(e); }                       // payroll/vt são cronológicos -> pega o valor mais recente
+function empOf(nome){ return (DB.employees||[]).find(e=>e.nome===nome); }
+// Preços por tipo de lavagem (editáveis). Ao registrar, o valor vem daqui.
+const DEFAULT_WASH_PRICES=[
+  {servico:'SulGás Completa',valor:48},{servico:'Completa',valor:54.90},
+  {servico:'Premium',valor:69.90},{servico:'Externa',valor:35},{servico:'Cortesia',valor:0}];
+const washQ=w=>num(w.qtd)||1;             // quantidade (default 1)
+const washTotal=w=>num(w.valor)*washQ(w); // total da linha = unit × qtd
+function priceOf(servico){ const p=(DB.washPrices||[]).find(x=>x.servico===servico); return p?num(p.valor):null; }
+function washServices(){ // união da tabela de preços + serviços já usados nas lavagens
+  const s=new Set((DB.washPrices||[]).map(p=>p.servico));
+  (DB.washes||[]).forEach(w=>{ if(w.servico)s.add(w.servico); }); return [...s]; }
+
+function persist(){ try{ localStorage.setItem(KEY,JSON.stringify(DB)); }
+  catch(e){ toast('Erro ao salvar (armazenamento cheio?)','err'); console.error(e);} }
+// save() = a data change -> stamp "última atualização" then persist.
+function save(){ DB.meta=DB.meta||{}; DB.meta.updatedAt=new Date().toISOString(); persist(); }
+
+function load(){
+  const raw=localStorage.getItem(KEY);
+  if(raw){ try{ Object.assign(DB,JSON.parse(raw)); (DB.washes||[]).forEach(w=>{ if(!w.tipo)w.tipo=washTipo(w); });
+    if(!DB.washPrices||!DB.washPrices.length)DB.washPrices=DEFAULT_WASH_PRICES.map(p=>({...p}));
+    if(!DB.employees||!DB.employees.length)DB.employees=buildEmployees(); return; }catch(e){ console.error('corrupt db',e);} }
+  seedFromWorkbook();
+}
+function seedFromWorkbook(){
+  const S=window.SEED||{};
+  DB.daily   =(S.daily||[]).map(d=>({id:uid(),...d}));
+  DB.caixa   =(S.caixa||[]).map(c=>({id:uid(),cat:catFromObs(c.obs),...c}));
+  DB.washes  =(S.washes||[]).map(w=>({id:uid(),...w,tipo:washTipo(w)}));
+  DB.plates  =(S.plates||[]).map(p=>({...p}));
+  DB.payroll =(S.payroll||[]).map(p=>({id:uid(),...p}));
+  DB.vt      =(S.vt||[]).map(v=>({id:uid(),...v}));
+  DB.invest  =(S.invest||[]).map(i=>({id:uid(),...i}));
+  DB.obra    =(S.obra||[]).map(o=>({id:uid(),...o}));
+  DB.monthly =(S.monthly||[]).map(m=>({...m}));            // historical reference (read-only)
+  DB.washPrices=DEFAULT_WASH_PRICES.map(p=>({...p}));
+  DB.employees=buildEmployees();
+  DB.meta    ={seeded:true, seededAt:new Date().toISOString()};
+  save();
+}
+// Classify a wash: SulGás (frota do contrato, p/ relatório deles) / Cortesia (grátis) / Normal.
+function washTipo(w){ if(w.tipo)return w.tipo; const s=(w.servico||'').toLowerCase();
+  if(/sulg[aá]s/.test(s))return 'SulGás'; if(/cortesia/.test(s))return 'Cortesia'; return 'Normal'; }
+function catFromObs(o){ o=(o||'').toLowerCase();
+  if(/sal[aá]rio|sal\b/.test(o))return'Salário'; if(/\bvt\b|transporte/.test(o))return'VT';
+  if(/anglo|alex/.test(o))return'Repasse Anglo'; if(/aspirador|produto|pretinho|pano|cera|shampoo|perfex|luva|saco|lixo/.test(o))return'Produtos Limpeza';
+  if(/[aá]gua|luz|energia/.test(o))return'Utilidades'; if(/imposto|simples/.test(o))return'Impostos';
+  if(/manuten|conserto|reparo/.test(o))return'Manutenção';
+  if(/reembolso|ressarc/.test(o))return'Reembolso'; if(/aluguel/.test(o))return'Aluguel';
+  return 'Outros'; }
+
+/* ===================================================================
+   COMPUTE — everything derived (the "automatic" layer)
+   =================================================================== */
+const EST_KEYS=['dinheiro','pix','debito','credito','mensalistas','convenios','sulgas','profes'];
+// Day total = the 8 money/category columns (matches the sheet's "Total Dia").
+// Wash money is collected in the same till, so lavagem is a SPLIT of this, never added.
+function dayTotal(d){ return EST_KEYS.reduce((a,k)=>a+num(d[k]),0); }
+const dayEst=dayTotal;
+
+function monthsList(){ // all YYYY-MM present in daily, sorted
+  const s=new Set(DB.daily.map(d=>ym(d.date)).filter(Boolean));
+  DB.caixa.forEach(c=>c.data&&s.add(ym(c.data)));
+  return [...s].sort();
+}
+function washTotalFor(mKey){ return sum(DB.washes.filter(w=>ym(w.data)===mKey),w=>num(w.valor)); }
+
+// Monthly P&L recomputed from live data (daily revenue + caixa expenses + wash detail)
+function pnl(mKey){
+  const days=DB.daily.filter(d=>ym(d.date)===mKey);
+  // Receita = daily total (the 8 columns); matches the sheet's monthly receita.
+  const receita=sum(days,dayTotal);
+  // Lavagem split = the daily lavagem column (col R) — this matches the sheet's lavagem figure.
+  // (The per-wash log is only the SulGás-fleet subset, so it is NOT used for revenue.)
+  const lavagem=Math.min(sum(days,d=>num(d.lavagem)),receita);
+  const estac=receita-lavagem;
+  // DESPESA — financial safety: historical months use the official sheet value (authoritative,
+  // since imported payroll has no year and can't be safely re-summed). New months compute from
+  // year-aware Caixa saídas + Folha entries (which carry a 'comp' = YYYY-MM competence).
+  const imported=monthlyByYM()[mKey];
+  const despesaCaixa=sum(DB.caixa.filter(c=>c.tipo==='saida'&&ym(c.data)===mKey),c=>num(c.valor));
+  const folha=sum(DB.payroll.filter(p=>p.comp===mKey),p=>num(p.total_final))
+             +sum(DB.vt.filter(p=>p.comp===mKey),p=>num(p.total));
+  const liveDespesa=despesaCaixa+folha;
+  const despSource=(imported&&imported.despesa)?'oficial':'calc';
+  const despesa=despSource==='oficial'?imported.despesa:liveDespesa;
+  return {mKey,receita,estac,lavagem,despesa,despSource,despesaCaixa,folha,liveDespesa,
+    byMethod:{dinheiro:sum(days,d=>num(d.dinheiro)),pix:sum(days,d=>num(d.pix)),
+      debito:sum(days,d=>num(d.debito)),credito:sum(days,d=>num(d.credito))},
+    byCat:{mensalistas:sum(days,d=>num(d.mensalistas)),convenios:sum(days,d=>num(d.convenios)),
+      sulgas:sum(days,d=>num(d.sulgas)),profes:sum(days,d=>num(d.profes))},
+    resultado:receita-despesa, margem: receita?(receita-despesa)/receita*100:0,
+    nDays:days.length};
+}
+function monthlyByYM(){ const o={};
+  (DB.monthly||[]).forEach(m=>o[`${m.year}-${String(m.month).padStart(2,'0')}`]=m); return o; }
+// Commission: each wash-staff prêmio = monthly lavagem revenue × rate (default 5.5%, per the sheet).
+const COMMISSION_RATE=0.055;
+function lavagemRevenue(mKey){ return pnl(mKey).lavagem; }
+function commissionFor(mKey,rate=COMMISSION_RATE){ return lavagemRevenue(mKey)*rate; }
+// Comissão por funcionário (regra do dono): por DIA, 7% até 7 carros lavados; 8+ -> o nº de carros vira o %
+// (10 carros = 10%). Comissão do mês = Σ dias [receita de lavagem do dia × taxa do dia]. Fonte = log de lavagens.
+function commissionRate(cars){ return cars<=7?0.07:cars/100; }
+function washDaysOf(mKey){ const b={}; (DB.washes||[]).forEach(w=>{ if(ym(w.data)!==mKey||!w.data)return;
+  b[w.data]=b[w.data]||{cars:0,rev:0}; b[w.data].cars+=washQ(w); b[w.data].rev+=washTotal(w); }); return b; }
+function commissionAuto(mKey){ const d=washDaysOf(mKey); let t=0; for(const k in d)t+=d[k].rev*commissionRate(d[k].cars); return round2(t); }
+function commissionDetail(mKey){ const d=washDaysOf(mKey); const days=Object.keys(d).length;
+  let cars=0,rev=0; for(const k in d){cars+=d[k].cars;rev+=d[k].rev;}
+  return {dias:days,carros:cars,receita:round2(rev),comissao:commissionAuto(mKey)}; }
+function caixaBalance(uptoMonth){ let bal=0; const list=[...DB.caixa].sort(by('data'));
+  for(const c of list){ if(uptoMonth&&ym(c.data)>uptoMonth)break; bal+=c.tipo==='entrada'?num(c.valor):-num(c.valor);} return bal; }
+
+const by=(k,dir=1)=>(a,b)=>((a[k]>b[k])?1:(a[k]<b[k])?-1:0)*dir;
+
+/* current selected month (global) */
+let CUR=null;
+function ensureCur(){ const ms=monthsList(); if(!CUR||!ms.includes(CUR)) CUR=ms[ms.length-1]||ym(todayISO()); }
+
+/* ===================================================================
+   SVG CHARTS (hand-rolled, no dependencies)
+   =================================================================== */
+const PAL=['#3da9fc','#2ecc71','#ffb648','#a78bfa','#2dd4bf','#ff5d6c','#f472b6','#94a3b8'];
+const SVGNS='http://www.w3.org/2000/svg';
+function svgEl(t,a){const n=document.createElementNS(SVGNS,t);for(const k in a)n.setAttribute(k,a[k]);return n;}
+function chartFrame(w,h){ const s=svgEl('svg',{class:'chart',viewBox:`0 0 ${w} ${h}`,preserveAspectRatio:'none'}); return s; }
+
+function lineChart(series,opts={}){ // series:[{name,color,points:[{x,y}]}], x labels shared
+  const w=opts.w||620,h=opts.h||220,pad={l:46,r:12,t:12,b:26};
+  const labels=opts.labels||[]; const s=chartFrame(w,h);
+  const all=series.flatMap(se=>se.points.map(p=>p.y));
+  let max=Math.max(1,...all), min=Math.min(0,...all);
+  const nx=labels.length||Math.max(...series.map(se=>se.points.length));
+  const X=i=>pad.l+(nx<=1?0:i*(w-pad.l-pad.r)/(nx-1));
+  const Y=v=>h-pad.b-(v-min)/(max-min||1)*(h-pad.t-pad.b);
+  for(let g=0;g<=4;g++){ const v=min+(max-min)*g/4, y=Y(v);
+    s.append(svgEl('line',{x1:pad.l,y1:y,x2:w-pad.r,y2:y,stroke:'#2c3c52','stroke-width':1}));
+    s.append(txt(4,y+4,opts.fmt?opts.fmt(v):Math.round(v),'#90a4bd',11,'start')); }
+  labels.forEach((lb,i)=>{ if(nx>12&&i%2)return; s.append(txt(X(i),h-8,lb,'#90a4bd',10.5,'middle')); });
+  series.forEach((se)=>{ let d=''; se.points.forEach((p,i)=>{ d+=(i?'L':'M')+X(i)+' '+Y(p.y); });
+    s.append(svgEl('path',{d,fill:'none',stroke:se.color,'stroke-width':2.2,'stroke-linejoin':'round'}));
+    se.points.forEach((p,i)=>s.append(svgEl('circle',{cx:X(i),cy:Y(p.y),r:2.6,fill:se.color}))); });
+  return s;
+}
+function barChart(data,opts={}){ // data:[{label,value,color?}]
+  const w=opts.w||620,h=opts.h||220,pad={l:46,r:12,t:12,b:34};
+  const s=chartFrame(w,h); const max=Math.max(1,...data.map(d=>d.value));
+  const bw=(w-pad.l-pad.r)/data.length;
+  for(let g=0;g<=4;g++){ const v=max*g/4,y=h-pad.b-(v/max)*(h-pad.t-pad.b);
+    s.append(svgEl('line',{x1:pad.l,y1:y,x2:w-pad.r,y2:y,stroke:'#2c3c52','stroke-width':1}));
+    s.append(txt(4,y+4,opts.fmt?opts.fmt(v):Math.round(v),'#90a4bd',11,'start')); }
+  data.forEach((d,i)=>{ const bh=(d.value/max)*(h-pad.t-pad.b); const x=pad.l+i*bw+bw*0.16;
+    s.append(svgEl('rect',{x,y:h-pad.b-bh,width:bw*0.68,height:Math.max(0,bh),rx:4,
+      fill:d.color||opts.color||PAL[i%PAL.length]}));
+    s.append(txt(pad.l+i*bw+bw/2,h-18,d.label,'#90a4bd',10.5,'middle','rotate'in opts?d.label:undefined)); });
+  return s;
+}
+function stackedBars(labels,parts,opts={}){ // parts:[{name,color,values:[]}]
+  const w=opts.w||620,h=opts.h||230,pad={l:46,r:12,t:12,b:30}; const s=chartFrame(w,h);
+  const totals=labels.map((_,i)=>sum(parts,p=>p.values[i]));
+  const max=Math.max(1,...totals); const bw=(w-pad.l-pad.r)/labels.length;
+  for(let g=0;g<=4;g++){ const v=max*g/4,y=h-pad.b-(v/max)*(h-pad.t-pad.b);
+    s.append(svgEl('line',{x1:pad.l,y1:y,x2:w-pad.r,y2:y,stroke:'#2c3c52','stroke-width':1}));
+    s.append(txt(4,y+4,opts.fmt?opts.fmt(v):Math.round(v),'#90a4bd',11,'start')); }
+  labels.forEach((lb,i)=>{ let acc=0; const x=pad.l+i*bw+bw*0.16, ww=bw*0.68;
+    parts.forEach(p=>{ const val=p.values[i]||0; const bh=val/max*(h-pad.t-pad.b);
+      s.append(svgEl('rect',{x,y:h-pad.b-acc-bh,width:ww,height:Math.max(0,bh),fill:p.color}));
+      acc+=bh; });
+    if(i%(labels.length>12?2:1)===0) s.append(txt(pad.l+i*bw+bw/2,h-8,lb,'#90a4bd',10,'middle')); });
+  return s;
+}
+function donut(data,opts={}){ // data:[{label,value,color}]
+  const sz=opts.sz||200,r=sz/2-6,cx=sz/2,cy=sz/2,inner=r*0.58;
+  const s=chartFrame(sz,sz); const tot=sum(data,d=>d.value)||1; let a=-Math.PI/2;
+  data.forEach((d,i)=>{ const ang=d.value/tot*Math.PI*2, a2=a+ang;
+    const x1=cx+r*Math.cos(a),y1=cy+r*Math.sin(a),x2=cx+r*Math.cos(a2),y2=cy+r*Math.sin(a2);
+    const xi1=cx+inner*Math.cos(a2),yi1=cy+inner*Math.sin(a2),xi2=cx+inner*Math.cos(a),yi2=cy+inner*Math.sin(a);
+    const large=ang>Math.PI?1:0;
+    s.append(svgEl('path',{d:`M${x1} ${y1}A${r} ${r} 0 ${large} 1 ${x2} ${y2}L${xi1} ${yi1}A${inner} ${inner} 0 ${large} 0 ${xi2} ${yi2}Z`,
+      fill:d.color||PAL[i%PAL.length]})); a=a2; });
+  s.append(txt(cx,cy-2,opts.center||'',  '#e8eef6',15,'middle'));
+  s.append(txt(cx,cy+15,opts.sub||'','#90a4bd',11,'middle'));
+  return s;
+}
+function txt(x,y,t,fill,size,anchor){ const n=svgEl('text',{x,y,fill,'font-size':size,'text-anchor':anchor||'start','font-family':'system-ui'}); n.textContent=t; return n; }
+function legend(items){ return el('div',{class:'legend'},items.map(it=>el('span',{},el('i',{style:`background:${it.color}`}),it.label))); }
+function chartCard(title,sub,node,leg){ return el('div',{class:'chartcard'},el('h3',{},title),sub?el('div',{class:'csub'},sub):null,node,leg||null); }
+
+/* ===================================================================
+   VIEWS
+   =================================================================== */
+const views={};
+// edit-mode state per dataset; set by a row's "editar" button, consumed by that view's form
+const EDITING={caixa:null,lavagem:null,payroll:null,vt:null,invest:null,plate:null};
+function startEdit(ds,id){ EDITING[ds]=id; render();
+  setTimeout(()=>{ const f=$('.view.active form.entry'); if(f)f.scrollIntoView({behavior:'smooth',block:'center'}); },30); }
+function editBtn(ds,id){ return el('button',{class:'edit',onclick:()=>startEdit(ds,id)},'editar'); }
+function editBanner(ds,label){ if(!EDITING[ds])return null;
+  return el('div',{class:'note',style:'border-color:var(--accent);margin-bottom:8px'},'✏️ Editando '+label+'. ',
+    el('a',{href:'#',onclick:e=>{e.preventDefault();EDITING[ds]=null;render();}},'cancelar edição')); }
+function render(){ ensureCur(); const v=$('#view-'+ROUTE); if(v){ v.innerHTML=''; views[ROUTE](v); }
+  $$('#monthSel option').length||fillMonthSel();
+  const st=$('#updStamp'); if(st) st.textContent='🕒 atualizado '+fmtDT(DB.meta&&DB.meta.updatedAt); }
+let ROUTE='dashboard';
+
+function fillMonthSel(){ const sel=$('#monthSel'); if(!sel)return; const ms=monthsList(); sel.innerHTML='';
+  ms.slice().reverse().forEach(m=>{ const [y,mo]=m.split('-'); sel.append(el('option',{value:m},`${MONTHS_FULL[+mo-1]} ${y}`)); });
+  sel.value=CUR; }
+
+/* ---- monthSelector control shown on month-scoped tabs ---- */
+function monthScoped(){ return ['dashboard','diario','caixa','lavagem','folha','relatorios'].includes(ROUTE); }
+
+/* ---------- DASHBOARD ---------- */
+views.dashboard=(root)=>{
+  const p=pnl(CUR); const ms=monthsList(); const idx=ms.indexOf(CUR);
+  const prev= idx>0? pnl(ms[idx-1]):null;
+  const delta=(cur,pr)=> pr? (pr===0?0:(cur-pr)/Math.abs(pr)*100):null;
+  const kpi=(label,val,sub,cls,d)=>el('div',{class:'card kpi'},el('h3',{},label),
+     el('div',{class:'val '+(cls||'')},val),
+     el('div',{class:'sub'}, d==null?sub:el('span',{class:'pill '+(d>=0?'up':'down')},(d>=0?'▲':'▼')+' '+pct(Math.abs(d)))," ",sub));
+  root.append(el('div',{class:'grid kpi'},
+    kpi('Receita',money(p.receita),'no mês', '', delta(p.receita,prev&&prev.receita)),
+    kpi('Despesa',money(p.despesa),'no mês','', delta(p.despesa,prev&&prev.despesa)),
+    kpi('Resultado',money(p.resultado),'lucro do mês',p.resultado>=0?'green':'red',delta(p.resultado,prev&&prev.resultado)),
+    kpi('Margem',pct(p.margem),'sobre a receita',p.margem>=0?'green':'red'),
+    kpi('Estacionamento',money(p.estac),'receita',''),
+    kpi('Lavagem',money(p.lavagem),'receita',''),
+  ));
+  // trend chart (last 12 months) auto
+  const last=ms.slice(-12); const pls=last.map(pnl);
+  root.append(el('div',{class:'section-title'},el('h2',{},'Evolução (12 meses)'),el('span',{class:'auto-badge'},'AUTO')));
+  root.append(el('div',{class:'grid two'},
+    chartCard('Receita × Despesa × Resultado','recalculado dos lançamentos',
+      lineChart([
+        {name:'Receita',color:PAL[0],points:pls.map(x=>({y:x.receita}))},
+        {name:'Despesa',color:PAL[5],points:pls.map(x=>({y:x.despesa}))},
+        {name:'Resultado',color:PAL[1],points:pls.map(x=>({y:x.resultado}))},
+      ],{labels:last.map(m=>MONTHS[+m.slice(5)-1]),fmt:money0}),
+      legend([{label:'Receita',color:PAL[0]},{label:'Despesa',color:PAL[5]},{label:'Resultado',color:PAL[1]}])),
+    chartCard('Formas de pagamento — '+MONTHS_FULL[+CUR.slice(5)-1],'estacionamento',
+      donut([
+        {label:'Dinheiro',value:p.byMethod.dinheiro,color:PAL[1]},
+        {label:'Pix',value:p.byMethod.pix,color:PAL[0]},
+        {label:'Débito',value:p.byMethod.debito,color:PAL[2]},
+        {label:'Crédito',value:p.byMethod.credito,color:PAL[3]},
+      ],{center:money(sum(Object.values(p.byMethod))),sub:'recebido'}),
+      legend([{label:'Dinheiro',color:PAL[1]},{label:'Pix',color:PAL[0]},{label:'Débito',color:PAL[2]},{label:'Crédito',color:PAL[3]}])),
+  ));
+  // est vs lavagem stacked
+  root.append(el('div',{class:'grid two',style:'margin-top:12px'},
+    chartCard('Estacionamento × Lavagem','composição da receita mensal',
+      stackedBars(last.map(m=>MONTHS[+m.slice(5)-1]),[
+        {name:'Estacionamento',color:PAL[0],values:pls.map(x=>x.estac)},
+        {name:'Lavagem',color:PAL[4],values:pls.map(x=>x.lavagem)},
+      ],{fmt:money0}),
+      legend([{label:'Estacionamento',color:PAL[0]},{label:'Lavagem',color:PAL[4]}])),
+    chartCard('Margem de lucro %','resultado ÷ receita',
+      lineChart([{name:'Margem',color:PAL[3],points:pls.map(x=>({y:x.margem}))}],
+        {labels:last.map(m=>MONTHS[+m.slice(5)-1]),fmt:v=>Math.round(v)+'%'})),
+  ));
+  root.append(el('div',{class:'note',style:'margin-top:14px'},
+    '💡 Tudo nesta aba é calculado automaticamente a partir dos seus lançamentos do Diário, Caixa, Lavagem e Folha. Você nunca digita nada aqui.'));
+};
+
+/* ---------- DIÁRIO (daily revenue) ---------- */
+const DAILY_COLS=[
+  {key:'dinheiro',label:'Dinheiro'},{key:'pix',label:'Pix'},{key:'debito',label:'Débito'},
+  {key:'credito',label:'Crédito'},{key:'mensalistas',label:'Mensal.'},{key:'convenios',label:'Convênio'},
+  {key:'sulgas',label:'Sulgás'},{key:'profes',label:'Outros'}];
+const ALL_DAILY=[...DAILY_COLS,{key:'lavagem',label:'Lavagem'}]; // for CSV (lavagem = split, not additive)
+views.diario=(root)=>{
+  const rows=DB.daily.filter(d=>ym(d.date)===CUR).sort(by('date'));
+  root.append(el('div',{class:'section-title'},el('h2',{},'Diário — '+MONTHS_FULL[+CUR.slice(5)-1]+' '+CUR.slice(0,4)),
+    el('span',{class:'hint'},rows.length+' dias lançados')));
+  // Pix is TYPED gross (cash included) but STORED net (pix-dinheiro), so totals/history stay identical.
+  const setFields=(d)=>{ ALL_DAILY.forEach(c=>$('[name='+c.key+']',f).value=d?(d[c.key]||''):'');
+    if(d)$('[name=pix]',f).value=(round2(num(d.pix)+num(d.dinheiro))||''); };
+  // form
+  const f=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const data=$('[name=date]',f).value; if(!data){toast('Informe a data','err');return;}
+    const rec={date:data}; ALL_DAILY.forEach(c=>rec[c.key]=num($('[name='+c.key+']',f).value));
+    if(rec.pix+0.01<rec.dinheiro){ toast('O Pix (com dinheiro) não pode ser menor que o Dinheiro','err'); return; }
+    rec.pix=round2(Math.max(0,rec.pix-rec.dinheiro)); // store net pix
+    if(rec.lavagem>dayTotal(rec)+0.01){ toast('Lavagem não pode ser maior que o total do dia','err'); return; }
+    const ex=DB.daily.find(d=>d.date===data);
+    if(ex){ Object.assign(ex,rec); toast('Dia atualizado ✓','ok'); } else { DB.daily.push({id:uid(),...rec}); toast('Dia adicionado ✓','ok'); }
+    save(); render();}},
+    el('label',{},'Data',el('input',{type:'date',name:'date',value:todayISO(),required:'1',
+      onchange:e=>{ setFields(DB.daily.find(d=>d.date===e.target.value)); liveTotal(); }})),
+    ...DAILY_COLS.map(c=>el('label',{title:c.key==='pix'?'digite o Pix JÁ INCLUINDO o dinheiro — o app desconta':''},
+      c.key==='pix'?'Pix (c/ dinheiro)':c.label,
+      el('input',{type:'number',step:'0.01',name:c.key,placeholder:'0',oninput:()=>liveTotal()}))),
+    el('label',{title:'Quanto do total acima foi lavagem (não soma de novo)'},'↳ dest. Lavagem',
+      el('input',{type:'number',step:'0.01',name:'lavagem',placeholder:'0'})),
+    el('div',{class:'full',style:'color:var(--muted);font-size:13px'},'Total do dia: ',el('b',{id:'liveTot',class:'calc-out'},'R$ 0,00'),
+      el('span',{id:'pixLiq',style:'margin-left:12px;color:var(--teal)'},'')),
+    el('div',{class:'actions'},el('button',{type:'submit',class:'btn'},'Salvar dia')));
+  function liveTotal(){ const din=num($('[name=dinheiro]',f).value), pixG=num($('[name=pix]',f).value);
+    let t=0; DAILY_COLS.forEach(c=>t+=num($('[name='+c.key+']',f).value)); t-=din; // pix is gross -> remove double-counted cash
+    $('#liveTot',f).textContent=money(t);
+    const pl=$('#pixLiq',f); if(pl)pl.textContent=din?('↳ Pix líquido '+money(Math.max(0,pixG-din))):''; }
+  root.append(f);
+  root.append(el('div',{class:'note',style:'margin:-4px 0 12px'},'💵 No campo “Pix (c/ dinheiro)” digite o valor cheio recebido (Pix já com o dinheiro vivo embutido); informe o Dinheiro ao lado e o app guarda o Pix líquido (Pix − Dinheiro). “dest. Lavagem” = quanto do total foi lavagem (já incluso).'));
+  // table
+  if(!rows.length){ root.append(el('div',{class:'empty'},'Nenhum lançamento neste mês. Use o formulário acima.')); return; }
+  const tb=el('tbody');
+  rows.forEach(d=>{ tb.append(el('tr',{class:isWeekend(d.date)?'weekend':''},
+    el('td',{},d.date.slice(8)+' '+wdName(d.date).slice(0,3)),
+    ...DAILY_COLS.map(c=>el('td',{},num(d[c.key])?money(d[c.key]):'·')),
+    el('td',{},el('b',{},money(dayTotal(d)))),
+    el('td',{style:'color:var(--teal)'},num(d.lavagem)?money(d.lavagem):'·'),
+    el('td',{},el('span',{class:'rowact'},
+      el('button',{class:'edit',onclick:()=>{ $('[name=date]',f).value=d.date; setFields(d); liveTotal(); f.scrollIntoView({behavior:'smooth'}); }},'editar'),
+      el('button',{class:'del',onclick:()=>confirmModal('Excluir dia',`Remover lançamento de ${d.date}?`,()=>{
+        DB.daily=DB.daily.filter(x=>x.id!==d.id); save(); render(); toast('Removido','ok');})},'×'))))); });
+  const tot=k=>sum(rows,r=>num(r[k]));
+  root.append(el('div',{class:'tablewrap'},el('table',{},
+    el('thead',{},el('tr',{},el('th',{},'Dia'),...DAILY_COLS.map(c=>el('th',{},c.label)),el('th',{},'Total'),el('th',{},'↳Lav.'),el('th',{},''))),
+    tb,
+    el('tfoot',{},el('tr',{},el('td',{},'Total mês'),...DAILY_COLS.map(c=>el('td',{},money(tot(c.key)))),
+      el('td',{},money(sum(rows,dayTotal))),el('td',{},money(tot('lavagem'))),el('td',{},''))))));
+  root.append(csvBar('diario'));
+};
+
+/* ---------- CAIXA ---------- */
+const CAIXA_CATS=['Salário','VT','Comissão','Produtos Limpeza','Manutenção','Utilidades','Impostos','Aluguel','Repasse Anglo','Reembolso','Outros'];
+views.caixa=(root)=>{
+  const rows=DB.caixa.filter(c=>ym(c.data)===CUR).sort(by('data'));
+  const ent=sum(rows.filter(r=>r.tipo==='entrada'),r=>num(r.valor));
+  const sai=sum(rows.filter(r=>r.tipo==='saida'),r=>num(r.valor));
+  root.append(el('div',{class:'grid kpi'},
+    el('div',{class:'card kpi'},el('h3',{},'Entradas mês'),el('div',{class:'val green'},money(ent))),
+    el('div',{class:'card kpi'},el('h3',{},'Saídas mês'),el('div',{class:'val red'},money(sai))),
+    el('div',{class:'card kpi'},el('h3',{},'Saldo do mês'),el('div',{class:'val '+(ent-sai>=0?'green':'red')},money(ent-sai))),
+    el('div',{class:'card kpi'},el('h3',{},'Saldo acumulado'),el('div',{class:'val'},money(caixaBalance(CUR))),el('div',{class:'sub'},'até fim do mês')),
+  ));
+  const ed=EDITING.caixa?DB.caixa.find(c=>c.id===EDITING.caixa):null;
+  if(ed)root.append(editBanner('caixa','movimento'));
+  const f=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const rec={tipo:$('[name=tipo]',f).value,data:$('[name=data]',f).value,
+      valor:num($('[name=valor]',f).value),cat:$('[name=cat]',f).value,obs:$('[name=obs]',f).value};
+    if(ed){ Object.assign(ed,rec); EDITING.caixa=null; toast('Movimento atualizado ✓','ok'); }
+    else { DB.caixa.push({id:uid(),...rec}); toast('Movimento lançado ✓','ok'); }
+    save(); render();}},
+    el('label',{},'Tipo',el('select',{name:'tipo'},el('option',{value:'saida'},'Saída'),el('option',{value:'entrada'},'Entrada'))),
+    el('label',{},'Data',el('input',{type:'date',name:'data',value:ed?ed.data:todayISO(),required:'1'})),
+    el('label',{},'Valor',el('input',{type:'number',step:'0.01',name:'valor',value:ed?ed.valor:'',placeholder:'0',required:'1'})),
+    el('label',{},'Categoria',el('select',{name:'cat'},...CAIXA_CATS.map(c=>el('option',{value:c},c)))),
+    el('label',{class:'full'},'Observação',el('input',{name:'obs',value:ed?ed.obs:'',placeholder:'descrição'})),
+    el('div',{class:'actions'},el('button',{class:'btn'},ed?'Salvar alteração':'Lançar')));
+  if(ed){ $('[name=tipo]',f).value=ed.tipo; $('[name=cat]',f).value=ed.cat||'Outros'; }
+  root.append(f);
+  if(!rows.length){ root.append(el('div',{class:'empty'},'Sem movimentos neste mês.')); return; }
+  const tb=el('tbody'); rows.forEach(c=>tb.append(el('tr',{},
+    el('td',{},c.data.slice(8)+'/'+c.data.slice(5,7)),
+    el('td',{},c.tipo==='entrada'?'Entrada':'Saída'),
+    el('td',{},el('span',{class:'tag'},c.cat||'—')),
+    el('td',{},c.obs||''),
+    el('td',{class:c.tipo==='entrada'?'pos':'neg'},(c.tipo==='entrada'?'+':'−')+money(c.valor)),
+    el('td',{},el('span',{class:'rowact'},editBtn('caixa',c.id),
+      el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover este movimento?',()=>{
+        DB.caixa=DB.caixa.filter(x=>x.id!==c.id);save();render();toast('Removido','ok');})},'×'))))));
+  root.append(el('div',{class:'tablewrap'},el('table',{},
+    el('thead',{},el('tr',{},el('th',{},'Data'),el('th',{},'Tipo'),el('th',{},'Categoria'),el('th',{},'Observação'),el('th',{},'Valor'),el('th',{},''))),
+    tb)));
+  root.append(csvBar('caixa'));
+};
+
+/* ---------- LAVAGEM ---------- */
+views.lavagem=(root)=>{
+  const rows=DB.washes.filter(w=>ym(w.data)===CUR).sort(by('data'));
+  const nWash=sum(rows,washQ), rev=sum(rows,washTotal), avg=nWash?rev/nWash:0;
+  const tipoQ=t=>sum(rows.filter(w=>(w.tipo||washTipo(w))===t),washQ);
+  root.append(el('div',{class:'grid kpi'},
+    el('div',{class:'card kpi'},el('h3',{},'Lavagens no mês'),el('div',{class:'val'},nWash)),
+    el('div',{class:'card kpi'},el('h3',{},'Receita lavagem'),el('div',{class:'val'},money(rev))),
+    el('div',{class:'card kpi'},el('h3',{},'Ticket médio (log)'),el('div',{class:'val'},money(avg))),
+    el('div',{class:'card kpi'},el('h3',{},'SulGás (mês)'),el('div',{class:'val',style:'color:var(--accent)'},tipoQ('SulGás'))),
+    el('div',{class:'card kpi'},el('h3',{},'Cortesias (mês)'),el('div',{class:'val',style:'color:var(--amber)'},tipoQ('Cortesia'))),
+    el('div',{class:'card kpi'},el('h3',{},'Placas no cadastro'),el('div',{class:'val'},DB.plates.length)),
+  ));
+  // Financeiro da Lavagem (mês) — receita lavagem − comissão − produtos = resultado
+  const lavRev=pnl(CUR).lavagem;
+  const comMes=sum(DB.payroll.filter(p=>p.comp===CUR),p=>num(p.comissao));
+  const prodMes=sum(DB.caixa.filter(c=>c.tipo==='saida'&&ym(c.data)===CUR&&/produto/i.test(c.cat||'')),c=>num(c.valor));
+  const resLav=lavRev-comMes-prodMes;
+  root.append(el('div',{class:'card',style:'margin-bottom:14px'},el('h3',{},'Financeiro da Lavagem — '+MONTHS_FULL[+CUR.slice(5)-1]),
+    el('div',{class:'grid kpi',style:'margin-top:8px'},
+      el('div',{class:'card kpi',style:'box-shadow:none'},el('h3',{},'Receita lavagem'),el('div',{class:'val'},money(lavRev)),el('div',{class:'sub'},'do Diário (col. lavagem)')),
+      el('div',{class:'card kpi',style:'box-shadow:none'},el('h3',{},'− Comissões'),el('div',{class:'val red'},money(comMes))),
+      el('div',{class:'card kpi',style:'box-shadow:none'},el('h3',{},'− Produtos limpeza'),el('div',{class:'val red'},money(prodMes))),
+      el('div',{class:'card kpi',style:'box-shadow:none'},el('h3',{},'= Resultado lavagem'),el('div',{class:'val '+(resLav>=0?'green':'red')},money(resLav))),
+    ),
+    el('div',{class:'note',style:'margin-top:4px'},'A “Receita lavagem” vem da coluna lavagem do Diário (total do mês). A lista abaixo é o registro operacional das lavagens (frota SulGás e outras) por placa.')));
+  const edw=EDITING.lavagem?DB.washes.find(w=>w.id===EDITING.lavagem):null;
+  if(edw)root.append(editBanner('lavagem','lavagem'));
+  const svcOpts=washServices();
+  const f=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const placa=$('[name=placa]',f).value.trim().toUpperCase();
+    const rec={placa,data:$('[name=data]',f).value,tipo:$('[name=wtipo]',f).value,servico:$('[name=servico]',f).value,
+      valor:num($('[name=valor]',f).value),qtd:Math.max(1,Math.round(num($('[name=qtd]',f).value))||1),
+      ticket:$('[name=ticket]',f).value,cliente:$('[name=cliente]',f).value};
+    if(rec.tipo==='Cortesia') rec.valor=0;
+    if(edw){ Object.assign(edw,rec); EDITING.lavagem=null; toast('Lavagem atualizada ✓','ok'); }
+    else { DB.washes.push({id:uid(),...rec}); toast('Lavagem registrada ✓','ok'); }
+    if(placa&&!DB.plates.find(p=>p.placa===placa)) DB.plates.push({placa,modelo:'',cor:'',ano:'',nome:rec.cliente});
+    save(); render();}},
+    el('label',{},'Data',el('input',{type:'date',name:'data',value:edw?edw.data:todayISO(),required:'1'})),
+    el('label',{title:'SulGás = frota do contrato (entra no relatório deles) · Cortesia = grátis'},'Tipo',
+      el('select',{name:'wtipo',onchange:e=>{ if(e.target.value==='Cortesia')$('[name=valor]',f).value='0'; }},
+      el('option',{},'Normal'),el('option',{},'SulGás'),el('option',{},'Cortesia'))),
+    el('label',{title:'Preço vem da tabela; selecionar preenche o valor sozinho'},'Serviço',
+      el('select',{name:'servico',onchange:e=>{ const p=priceOf(e.target.value); if(p!=null && $('[name=wtipo]',f).value!=='Cortesia')$('[name=valor]',f).value=p; }},
+        ...svcOpts.map(s=>el('option',{},s)))),
+    el('label',{title:'quantas lavagens desse tipo nesse dia'},'Qtde',el('input',{type:'number',step:'1',min:'1',name:'qtd',value:edw?(edw.qtd||1):1})),
+    el('label',{},'Valor (unit.)',el('input',{type:'number',step:'0.01',name:'valor',value:edw?edw.valor:'',placeholder:'0'})),
+    el('label',{title:'deixe em branco p/ lavagem avulsa (placa indiferente)'},'Placa (opcional)',el('input',{name:'placa',list:'platelist',value:edw?edw.placa:'',placeholder:'vazio = avulsa',
+      oninput:e=>{const p=DB.plates.find(x=>x.placa===e.target.value.toUpperCase()); if(p)$('[name=cliente]',f).value=p.nome||'';}})),
+    el('label',{},'Ticket',el('input',{name:'ticket',value:edw?edw.ticket:'',placeholder:'nº'})),
+    el('label',{},'Cliente / motorista',el('input',{name:'cliente',value:edw?edw.cliente:'',placeholder:'nome'})),
+    el('div',{class:'actions'},el('button',{class:'btn'},edw?'Salvar alteração':'Registrar')));
+  if(edw){ $('[name=servico]',f).value=edw.servico||svcOpts[0]; $('[name=wtipo]',f).value=edw.tipo||'Normal'; }
+  else if(svcOpts.length){ const p=priceOf(svcOpts[0]); if(p!=null)$('[name=valor]',f).value=p; }
+  const dl=el('datalist',{id:'platelist'}); DB.plates.forEach(p=>dl.append(el('option',{value:p.placa}))); f.append(dl);
+  root.append(f);
+  // ----- Tabela de preços (editável) -----
+  root.append(el('details',{style:'margin:-4px 0 12px'},el('summary',{style:'cursor:pointer;color:var(--muted);font-size:13px'},'⚙️ Tabela de preços dos tipos de lavagem'),
+    (()=>{ const box=el('div',{style:'margin-top:8px'});
+      const tbp=el('tbody'); (DB.washPrices||[]).forEach(p=>tbp.append(el('tr',{},
+        el('td',{},p.servico),el('td',{},money(p.valor)),
+        el('td',{},el('span',{class:'rowact'},
+          el('button',{class:'edit',onclick:()=>formModal('Editar preço — '+p.servico,
+            [{key:'servico',label:'Tipo',value:p.servico},{key:'valor',label:'Valor (R$)',value:p.valor}],
+            o=>{p.servico=o.servico;p.valor=num(o.valor);save();render();toast('Preço atualizado ✓','ok');})},'editar'),
+          el('button',{class:'del',onclick:()=>confirmModal('Excluir tipo','Remover '+p.servico+' da tabela?',()=>{
+            DB.washPrices=DB.washPrices.filter(x=>x!==p);save();render();})},'×'))))));
+      box.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},el('th',{},'Tipo'),el('th',{},'Valor'),el('th',{},''))),tbp)));
+      box.append(el('button',{class:'btn ghost sm',style:'margin-top:8px',onclick:()=>formModal('Novo tipo de lavagem',
+        [{key:'servico',label:'Nome do tipo',value:''},{key:'valor',label:'Valor (R$)',value:''}],
+        o=>{ if(!o.servico)return; DB.washPrices.push({servico:o.servico,valor:num(o.valor)});save();render();toast('Tipo adicionado ✓','ok');})},'+ Novo tipo'));
+      return box; })()));
+  const tipoTag=t=>{ t=t||'Normal'; const c=t==='SulGás'?'var(--accent)':t==='Cortesia'?'var(--amber)':'var(--muted)';
+    return el('span',{class:'tag',style:'color:'+c}, t); };
+  if(rows.length){ const tb=el('tbody'); rows.forEach(w=>tb.append(el('tr',{},
+    el('td',{},w.data?w.data.slice(8)+'/'+w.data.slice(5,7):'—'),
+    el('td',{},tipoTag(w.tipo)),
+    el('td',{},w.placa||'—'),el('td',{},w.servico||''),el('td',{},washQ(w)),el('td',{},w.cliente||''),el('td',{},w.ticket||''),
+    el('td',{},money(washTotal(w))),
+    el('td',{},el('span',{class:'rowact'},editBtn('lavagem',w.id),el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover esta lavagem?',()=>{
+      DB.washes=DB.washes.filter(x=>x.id!==w.id);save();render();toast('Removido','ok');})},'×'))))));
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Data'),el('th',{},'Tipo'),el('th',{},'Placa'),el('th',{},'Serviço'),el('th',{},'Qtd'),el('th',{},'Cliente'),el('th',{},'Ticket'),el('th',{},'Valor'),el('th',{},''))),tb,
+      el('tfoot',{},el('tr',{},el('td',{},'Total'),el('td',{},''),el('td',{},''),el('td',{},''),el('td',{},nWash),el('td',{},''),el('td',{},''),el('td',{},money(rev)),el('td',{},''))))));
+  } else root.append(el('div',{class:'empty'},'Sem lavagens neste mês.'));
+  root.append(csvBar('washes'));
+  // ----- Relatório SulGás (frota do contrato) — p/ enviar e cobrar a SulGás -----
+  const sg=rows.filter(w=>(w.tipo||washTipo(w))==='SulGás');
+  const sgQ=sum(sg,washQ), sgTot=sum(sg,washTotal);
+  root.append(el('div',{class:'section-title',style:'margin-top:18px'},el('h2',{},'📄 Relatório SulGás'),el('span',{class:'auto-badge'},'P/ COBRAR'),
+    el('span',{class:'hint'},'lavagens da frota — envie pra SulGás')));
+  root.append(el('h3',{},MONTHS_FULL[+CUR.slice(5)-1]+' '+CUR.slice(0,4)+' — '+sgQ+' lavagens · total '+money(sgTot)));
+  if(sg.length){ const tg=el('tbody'); sg.forEach(w=>tg.append(el('tr',{},
+      el('td',{},w.data?w.data.slice(8)+'/'+w.data.slice(5,7):'—'),el('td',{},w.placa||'—'),el('td',{},w.cliente||''),
+      el('td',{},w.servico||''),el('td',{},washQ(w)),el('td',{},w.ticket||''),el('td',{},money(washTotal(w))))));
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Data'),el('th',{},'Placa'),el('th',{},'Motorista'),el('th',{},'Serviço'),el('th',{},'Qtd'),el('th',{},'Ticket'),el('th',{},'Valor'))),tg,
+      el('tfoot',{},el('tr',{},el('td',{},'Total'),el('td',{},''),el('td',{},''),el('td',{},''),el('td',{},sgQ),el('td',{},''),el('td',{},money(sgTot)))))));
+    root.append(el('div',{class:'toolbar'},el('span',{class:'spacer'}),el('button',{class:'btn sm',onclick:()=>{
+      download('relatorio_SulGas_'+CUR+'_'+fileStamp()+'.csv',toCSV(sg,[{key:'data'},{key:'placa'},{label:'motorista',get:w=>w.cliente},{key:'servico'},{label:'qtd',get:washQ},{key:'ticket'},{label:'valor',get:washTotal}]));
+      toast('Relatório SulGás exportado ✓','ok');}},'⬇ Exportar p/ SulGás (CSV)')));
+  } else root.append(el('div',{class:'empty'},'Nenhuma lavagem SulGás neste mês. Marque o Tipo = SulGás ao registrar.'));
+  // Resumo SulGás por mês (histórico p/ a SulGás)
+  const sgHist=monthsList().slice(-12).map(mk=>{ const ws=DB.washes.filter(w=>ym(w.data)===mk&&(w.tipo||washTipo(w))==='SulGás');
+    return {mk,q:sum(ws,washQ),t:sum(ws,washTotal)}; }).filter(x=>x.q);
+  if(sgHist.length){ root.append(el('h3',{style:'margin-top:14px'},'Resumo SulGás por mês'));
+    const tsr=el('tbody'); sgHist.forEach(x=>tsr.append(el('tr',{},el('td',{},MONTHS[+x.mk.slice(5)-1]+'/'+x.mk.slice(0,4)),el('td',{},x.q),el('td',{},money(x.t)))));
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},el('th',{},'Mês'),el('th',{},'Lavagens'),el('th',{},'Valor'))),tsr,
+      el('tfoot',{},el('tr',{},el('td',{},'Total'),el('td',{},sum(sgHist,x=>x.q)),el('td',{},money(sum(sgHist,x=>x.t)))))))); }
+  // ----- Cortesias — quem usou (grátis) -----
+  const cz=rows.filter(w=>(w.tipo||washTipo(w))==='Cortesia');
+  root.append(el('h3',{style:'margin-top:18px'},'Cortesias — '+MONTHS_FULL[+CUR.slice(5)-1]+' ('+sum(cz,washQ)+')'));
+  if(cz.length){ const tc=el('tbody'); cz.forEach(w=>tc.append(el('tr',{},
+      el('td',{},w.data?w.data.slice(8)+'/'+w.data.slice(5,7):'—'),el('td',{},w.placa||'—'),el('td',{},w.cliente||'—'),el('td',{},washQ(w)),el('td',{},w.servico||''))));
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Data'),el('th',{},'Placa'),el('th',{},'Quem usou'),el('th',{},'Qtd'),el('th',{},'Serviço'))),tc)));
+  } else root.append(el('div',{class:'empty'},'Nenhuma cortesia neste mês.'));
+  // Plate registry (editable)
+  root.append(el('h3',{style:'margin-top:18px'},'Cadastro de placas ('+DB.plates.length+')'));
+  const tbp=el('tbody'); DB.plates.slice().sort(by('placa')).forEach(pl=>tbp.append(el('tr',{},
+    el('td',{},pl.placa),el('td',{},pl.modelo||'·'),el('td',{},pl.cor||'·'),el('td',{},pl.ano||'·'),el('td',{},pl.nome||'·'),
+    el('td',{},el('span',{class:'rowact'},
+      el('button',{class:'edit',onclick:()=>formModal('Editar placa '+pl.placa,
+        [{key:'modelo',label:'Modelo',value:pl.modelo},{key:'cor',label:'Cor',value:pl.cor},{key:'ano',label:'Ano',value:pl.ano},{key:'nome',label:'Cliente',value:pl.nome}],
+        o=>{Object.assign(pl,o);save();render();toast('Placa atualizada ✓','ok');})},'editar'),
+      el('button',{class:'del',onclick:()=>confirmModal('Excluir placa','Remover '+pl.placa+' do cadastro?',()=>{
+        DB.plates=DB.plates.filter(x=>x.placa!==pl.placa);save();render();})},'×'))))));
+  root.append(el('div',{class:'tablewrap'+(DB.plates.length>20?' tall':'')},el('table',{},el('thead',{},el('tr',{},
+    el('th',{},'Placa'),el('th',{},'Modelo'),el('th',{},'Cor'),el('th',{},'Ano'),el('th',{},'Cliente'),el('th',{},''))),tbp)));
+};
+
+/* ---------- FOLHA (payroll + VT + schedule) ---------- */
+views.folha=(root)=>{
+  const mLabel=MONTHS_FULL[+CUR.slice(5)-1]+' '+CUR.slice(0,4);
+  const payM=DB.payroll.filter(p=>p.comp===CUR), vtM=DB.vt.filter(p=>p.comp===CUR);
+  root.append(el('div',{class:'section-title'},el('h2',{},'Folha — '+mLabel),el('span',{class:'hint'},'salário, VT, comissão, horas-extras (use o seletor de mês no topo)')));
+  // Per-employee summary for the selected month
+  const names=[...new Set([...payM,...vtM].map(p=>p.nome).filter(Boolean))];
+  if(names.length){ root.append(el('div',{class:'grid kpi'},...names.map(nm=>{
+    const ps=payM.filter(p=>p.nome===nm), vs=vtM.filter(p=>p.nome===nm);
+    const sal=sum(ps,p=>num(p.total_final)), vtv=sum(vs,p=>num(p.total));
+    const com=sum(ps,p=>num(p.comissao)), hx=sum(ps,p=>num(p.total_hx)); const cr=(ps[0]||{}).comr;
+    return el('div',{class:'card kpi'},el('h3',{},nm),
+      el('div',{class:'val',style:'font-size:18px'},money(sal+vtv)),
+      el('div',{class:'sub'},`Sal ${money(sal)} · VT ${money(vtv)}`),
+      el('div',{class:'sub'},`Comissão ${money(com)}${cr?` (${pct(cr)})`:''} · H-extra ${money(hx)}`)); })));
+  }
+  // Cadastro de funcionários (valores predefinidos editáveis) — ao lançar você só põe os dias
+  root.append(el('details',{style:'margin-bottom:12px'},el('summary',{style:'cursor:pointer;color:var(--muted);font-size:13px'},'⚙️ Cadastro de funcionários (salário fixo, VT/dia)'),
+    (()=>{ const box=el('div',{style:'margin-top:8px'});
+      const tbe=el('tbody'); (DB.employees||[]).forEach(em=>tbe.append(el('tr',{},
+        el('td',{},em.nome),el('td',{},money(em.salario)),el('td',{},money(em.vt_dia)),
+        el('td',{},el('span',{class:'rowact'},
+          el('button',{class:'edit',onclick:()=>formModal('Editar — '+em.nome,
+            [{key:'nome',label:'Nome',value:em.nome},{key:'salario',label:'Salário fixo (R$/mês)',value:em.salario},{key:'vt_dia',label:'VT R$/dia',value:em.vt_dia}],
+            o=>{em.nome=o.nome;em.salario=num(o.salario);em.vt_dia=num(o.vt_dia);save();render();toast('Funcionário atualizado ✓','ok');})},'editar'),
+          el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover '+em.nome+' do cadastro?',()=>{
+            DB.employees=DB.employees.filter(x=>x!==em);save();render();})},'×'))))));
+      box.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},el('th',{},'Funcionário'),el('th',{},'Salário/mês'),el('th',{},'VT/dia'),el('th',{},''))),tbe)));
+      box.append(el('button',{class:'btn ghost sm',style:'margin-top:8px',onclick:()=>formModal('Novo funcionário',
+        [{key:'nome',label:'Nome',value:''},{key:'salario',label:'Salário fixo (R$/mês)',value:''},{key:'vt_dia',label:'VT R$/dia',value:''}],
+        o=>{ if(!o.nome)return; DB.employees.push({nome:o.nome,salario:num(o.salario),vt_dia:num(o.vt_dia)});save();render();toast('Funcionário adicionado ✓','ok');})},'+ Novo funcionário'));
+      box.append(el('div',{class:'note',style:'margin-top:6px'},'Preenche o lançamento sozinho ao escolher o funcionário — você só informa os dias. A comissão é automática (7% até 7 carros/dia, 8+ o nº de carros vira o %).'));
+      return box; })()));
+  // Salários
+  const ptot=sum(payM,p=>num(p.total_final));
+  root.append(el('h3',{style:'margin-top:6px'},'Salários — '+mLabel+' ('+payM.length+' · total '+money(ptot)+')'));
+  const edp=EDITING.payroll?DB.payroll.find(p=>p.id===EDITING.payroll):null;
+  if(EDITING.payroll&&edp) root.append(editBanner('payroll','salário de '+edp.nome));
+  const f=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const comp=$('[name=comp]',f).value||CUR;
+    const r={nome:$('[name=nome]',f).value,comp,periodo:MONTHS_FULL[+comp.slice(5)-1],
+      rs_hx:num($('[name=rs_hx]',f).value),hx_mes:num($('[name=hx_mes]',f).value),
+      extra:num($('[name=extra]',f).value),descontos:num($('[name=descontos]',f).value),
+      atividade:$('[name=atividade]',f).value,
+      data_pgto:$('[name=data_pgto]',f).value,obs:$('[name=obs]',f).value};
+    r.total1=round2(num($('[name=salario]',f).value)); r.total_hx=round2(r.rs_hx*r.hx_mes);  // salário = valor FIXO
+    r.comissao=commissionAuto(comp); r.comr=0; r.total_prem=round2(r.comissao+r.extra);
+    r.total_final=round2(r.total1+r.total_hx+r.comissao+r.extra+r.descontos);
+    if(edp){ Object.assign(edp,r); EDITING.payroll=null; toast('Salário atualizado ✓','ok'); }
+    else { DB.payroll.push({id:uid(),...r}); toast('Salário lançado ✓','ok'); }
+    save(); render();}},
+    el('label',{},'Funcionário',el('input',{name:'nome',list:'emps',value:edp?edp.nome:'',required:'1',
+      onchange:e=>{ const em=empOf(e.target.value); if(em&&em.salario)$('[name=salario]',f).value=em.salario; prev(); }})),
+    el('label',{},'Competência',el('input',{type:'month',name:'comp',value:edp?edp.comp:CUR,oninput:prev})),
+    el('label',{title:'salário fixo do mês (vem do cadastro; ajuste se faltou dias)'},'Salário (R$)',el('input',{type:'number',step:'0.01',name:'salario',value:edp?edp.total1:'',placeholder:'0',oninput:prev})),
+    el('label',{},'R$/h-extra',el('input',{type:'number',step:'0.01',name:'rs_hx',value:edp?edp.rs_hx:'',oninput:prev})),
+    el('label',{},'H-extras',el('input',{type:'number',step:'0.01',name:'hx_mes',value:edp?edp.hx_mes:'',oninput:prev})),
+    el('label',{title:'o que fez nas horas extras'},'Atividade extra',el('input',{name:'atividade',value:edp?edp.atividade:'',placeholder:'ex: lavagem extra, obra'})),
+    el('label',{title:'automática: 7% até 7 carros/dia, 8+ o nº de carros vira o %'},'Comissão (auto)',el('input',{type:'text',name:'comauto',readonly:'1',style:'color:var(--teal)'})),
+    el('label',{title:'bônus manual: feriado, domingo trabalhado, etc.'},'Extra/Bônus',el('input',{type:'number',step:'0.01',name:'extra',value:edp?(edp.extra||''):'',placeholder:'0',oninput:prev})),
+    el('label',{},'Descontos',el('input',{type:'number',step:'0.01',name:'descontos',value:edp?edp.descontos:'',placeholder:'-',oninput:prev})),
+    el('label',{},'Data pgto',el('input',{name:'data_pgto',value:edp?edp.data_pgto:'',placeholder:'ex: 5/5'})),
+    el('label',{class:'full'},'Obs',el('input',{name:'obs',value:edp?edp.obs:''})),
+    el('div',{class:'full',style:'font-size:13px;color:var(--muted)',id:'salPrev'}),
+    el('div',{class:'actions'},el('button',{class:'btn'},edp?'Salvar alteração':'Lançar salário')));
+  function prev(){ const comp=$('[name=comp]',f).value||CUR;
+    const base=num($('[name=salario]',f).value);
+    const hx=num($('[name=rs_hx]',f).value)*num($('[name=hx_mes]',f).value);
+    const com=commissionAuto(comp); const det=commissionDetail(comp); const desc=num($('[name=descontos]',f).value); const extra=num($('[name=extra]',f).value);
+    const ca=$('[name=comauto]',f); if(ca)ca.value=money(com);
+    $('#salPrev',f).innerHTML=`Salário ${money(base)} + H-extra ${money(hx)} + <b style="color:var(--teal)">comissão ${money(com)}</b> (auto: ${det.carros} carros em ${det.dias} dias)${extra?' + bônus '+money(extra):''} ${desc?'− '+money(-desc):''} = <b class="calc-out">${money(base+hx+com+extra+desc)}</b>`; }
+  const empset=[...new Set([...(DB.employees||[]),...DB.payroll,...DB.vt].map(p=>p.nome).filter(Boolean))];
+  const dl=el('datalist',{id:'emps'}); empset.forEach(n=>dl.append(el('option',{value:n}))); f.append(dl);
+  root.append(f);
+  prev();
+  if(!payM.length) root.append(el('div',{class:'empty'},'Sem salários lançados em '+mLabel+'. Use o formulário acima.'));
+  const tb=el('tbody'); payM.forEach(p=>tb.append(el('tr',{},
+    el('td',{},p.nome),el('td',{},p.periodo||''),
+    el('td',{},money(p.total1)),
+    el('td',{title:p.atividade||''},p.total_hx?money(p.total_hx):'·',p.atividade?el('div',{style:'font-size:11px;color:var(--muted)'},p.atividade):null),
+    el('td',{style:'color:var(--teal)'},num(p.comissao)?money(p.comissao):'·',num(p.extra)?el('div',{style:'font-size:11px;color:var(--amber)'},'+bônus '+money(p.extra)):null),
+    el('td',{class:num(p.descontos)<0?'neg':''},p.descontos?money(p.descontos):'·'),
+    el('td',{},el('b',{},money(p.total_final))),el('td',{},p.data_pgto||''),
+    el('td',{},el('span',{class:'rowact'},editBtn('payroll',p.id),el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover?',()=>{
+      DB.payroll=DB.payroll.filter(x=>x.id!==p.id);save();render();})},'×'))))));
+  root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+    el('th',{},'Nome'),el('th',{},'Compet.'),el('th',{},'Salário'),el('th',{},'H-extra'),el('th',{},'Comissão'),el('th',{},'Desc.'),el('th',{},'Total'),el('th',{},'Pgto'),el('th',{},''))),tb)));
+  // VT
+  const vtot=sum(vtM,p=>num(p.total));
+  root.append(el('h3',{style:'margin-top:20px'},'Vale-Transporte — '+mLabel+' ('+money(vtot)+')'));
+  const edv=EDITING.vt?DB.vt.find(p=>p.id===EDITING.vt):null;
+  if(edv)root.append(editBanner('vt','VT de '+edv.nome));
+  const fv=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const dias=num($('[name=vdias]',fv).value),rd=num($('[name=vrs]',fv).value),comp=$('[name=vcomp]',fv).value||CUR;
+    const rec={nome:$('[name=vnome]',fv).value,comp,periodo:MONTHS_FULL[+comp.slice(5)-1],dias,rs_dia:rd,total:round2(dias*rd),data_pgto:$('[name=vpg]',fv).value};
+    if(edv){ Object.assign(edv,rec); EDITING.vt=null; toast('VT atualizado ✓','ok'); }
+    else { DB.vt.push({id:uid(),obs:'',...rec}); toast('VT lançado ✓','ok'); }
+    save();render();}},
+    el('label',{},'Funcionário',el('input',{name:'vnome',list:'emps',value:edv?edv.nome:'',required:'1',
+      onchange:e=>{ const em=empOf(e.target.value); if(em&&em.vt_dia)$('[name=vrs]',fv).value=em.vt_dia; }})),
+    el('label',{},'Competência',el('input',{type:'month',name:'vcomp',value:edv?edv.comp:CUR})),
+    el('label',{},'Dias',el('input',{type:'number',name:'vdias',value:edv?edv.dias:''})),
+    el('label',{},'R$/dia',el('input',{type:'number',step:'0.01',name:'vrs',value:edv?edv.rs_dia:10})),
+    el('label',{},'Data pgto',el('input',{name:'vpg',value:edv?edv.data_pgto:''})),
+    el('div',{class:'actions'},el('button',{class:'btn'},edv?'Salvar alteração':'Lançar VT')));
+  root.append(fv);
+  const tbv=el('tbody'); vtM.forEach(p=>tbv.append(el('tr',{},
+    el('td',{},p.nome),el('td',{},p.periodo),el('td',{},p.dias||'·'),el('td',{},money(p.rs_dia)),el('td',{},el('b',{},money(p.total))),el('td',{},p.data_pgto||''),
+    el('td',{},el('span',{class:'rowact'},editBtn('vt',p.id),el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover?',()=>{
+      DB.vt=DB.vt.filter(x=>x.id!==p.id);save();render();})},'×'))))));
+  root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+    el('th',{},'Nome'),el('th',{},'Período'),el('th',{},'Dias'),el('th',{},'R$/dia'),el('th',{},'Total'),el('th',{},'Pgto'),el('th',{},''))),tbv)));
+  // schedule (reference)
+  const horario=(window.SEED&&window.SEED.reference&&window.SEED.reference['Horário Funcionários'])||[];
+  if(horario.length){ root.append(el('h3',{style:'margin-top:20px'},'Horários (referência)'));
+    const tbh=el('tbody'); horario.forEach(r=>tbh.append(el('tr',{},...r.map((c,i)=>el('td',{},c==null?'':String(c))))));
+    root.append(el('div',{class:'tablewrap tall'},el('table',{style:'min-width:700px'},tbh))); }
+  root.append(csvBar('payroll'));
+};
+
+/* ---------- RELATÓRIOS (auto monthly P&L + weekly) ---------- */
+views.relatorios=(root)=>{
+  root.append(el('div',{class:'section-title'},el('h2',{},'Relatórios'),el('span',{class:'auto-badge'},'AUTO'),
+    el('span',{class:'hint'},'recalculado dos lançamentos')));
+  // Conferência: where the app's recomputed receita/lavagem differs from the old sheet summary
+  const mb=monthlyByYM(); const disc=[];
+  Object.keys(mb).forEach(mk=>{ const p=pnl(mk),s=mb[mk];
+    if(s.receita&&Math.abs(p.receita-s.receita)>2) disc.push(`${MONTHS_FULL[+mk.slice(5)-1]}/${mk.slice(0,4)}: app ${money(p.receita)} × planilha ${money(s.receita)} (Δ ${money(p.receita-s.receita)})`);
+    if(s.lavagem&&Math.abs(p.lavagem-s.lavagem)>2) disc.push(`Lavagem ${MONTHS_FULL[+mk.slice(5)-1]}/${mk.slice(0,4)}: app ${money(p.lavagem)} × planilha ${money(s.lavagem)}`);
+  });
+  if(disc.length) root.append(el('div',{class:'note',style:'border-color:var(--amber)'},
+    el('b',{},'⚠ Conferência — '+disc.length+' divergência(s) onde a planilha não batia com os próprios lançamentos diários:'),
+    el('ul',{style:'margin:6px 0 0;padding-left:18px'},disc.map(d=>el('li',{html:d}))),
+    el('div',{style:'margin-top:6px;color:var(--muted)'},'O app usa a soma dos dias (correta). Verifique se concorda — depois é só seguir pelo app.')));
+  // annual P&L tables grouped by year
+  const ms=monthsList(); const years=[...new Set(ms.map(m=>m.slice(0,4)))];
+  years.forEach(y=>{ const mms=ms.filter(m=>m.startsWith(y)).map(pnl);
+    root.append(el('h3',{style:'margin-top:14px'},'Resultado '+y));
+    const tb=el('tbody'); mms.forEach(p=>tb.append(el('tr',{},
+      el('td',{},MONTHS_FULL[+p.mKey.slice(5)-1]),el('td',{},money(p.receita)),el('td',{},money(p.estac)),
+      el('td',{},money(p.lavagem)),el('td',{},money(p.despesa)),
+      el('td',{class:p.resultado>=0?'pos':'neg'},money(p.resultado)),el('td',{class:p.margem>=0?'pos':'neg'},pct(p.margem)))));
+    const T=k=>sum(mms,x=>x[k]);
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Mês'),el('th',{},'Receita'),el('th',{},'Estac.'),el('th',{},'Lavagem'),el('th',{},'Despesa'),el('th',{},'Resultado'),el('th',{},'Margem'))),tb,
+      el('tfoot',{},el('tr',{},el('td',{},'Ano'),el('td',{},money(T('receita'))),el('td',{},money(T('estac'))),el('td',{},money(T('lavagem'))),
+        el('td',{},money(T('despesa'))),el('td',{},money(T('resultado'))),
+        el('td',{},pct(T('receita')?(T('resultado')/T('receita')*100):0)))))));
+  });
+  // weekly breakdown for current month
+  root.append(el('h3',{style:'margin-top:18px'},'Semanas — '+MONTHS_FULL[+CUR.slice(5)-1]+' '+CUR.slice(0,4)));
+  const days=DB.daily.filter(d=>ym(d.date)===CUR).sort(by('date'));
+  const weeks={}; days.forEach(d=>{ const dt=new Date(d.date+'T12:00:00'); const wk=Math.ceil((dt.getDate()+ (new Date(CUR+'-01T12:00:00').getDay()))/7);
+    (weeks[wk]=weeks[wk]||[]).push(d); });
+  const tbw=el('tbody'); Object.keys(weeks).sort((a,b)=>a-b).forEach(wk=>{ const ds=weeks[wk];
+    tbw.append(el('tr',{},el('td',{},'Semana '+wk),el('td',{},ds[0].date.slice(8)+'–'+ds[ds.length-1].date.slice(8)),
+      el('td',{},ds.length),el('td',{},money(sum(ds,dayTotal))),el('td',{},money(sum(ds,dayTotal)/ds.length)))); });
+  root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+    el('th',{},'Semana'),el('th',{},'Período'),el('th',{},'Dias'),el('th',{},'Receita'),el('th',{},'Média/dia'))),tbw)));
+  // Despesas por categoria — current month (Caixa saídas by category + Folha breakdown)
+  root.append(el('h3',{style:'margin-top:18px'},'Despesas por categoria — '+MONTHS_FULL[+CUR.slice(5)-1]+' '+CUR.slice(0,4)));
+  const cat={}; DB.caixa.filter(c=>c.tipo==='saida'&&ym(c.data)===CUR).forEach(c=>cat[c.cat||'Outros']=(cat[c.cat||'Outros']||0)+num(c.valor));
+  const payM=DB.payroll.filter(p=>p.comp===CUR), vtM=DB.vt.filter(p=>p.comp===CUR);
+  const folhaCat={'Salário (base)':sum(payM,p=>num(p.total1)),'Horas-extras':sum(payM,p=>num(p.total_hx)),
+    'Comissão':sum(payM,p=>num(p.comissao)),'VT':sum(vtM,p=>num(p.total))};
+  Object.entries(folhaCat).forEach(([k,v])=>{ if(v)cat[k]=(cat[k]||0)+v; });
+  const catRows=Object.entries(cat).filter(([,v])=>v).sort((a,b)=>b[1]-a[1]);
+  const totCat=sum(catRows,r=>r[1]);
+  if(catRows.length){ const tbc=el('tbody'); catRows.forEach(([k,v])=>tbc.append(el('tr',{},
+      el('td',{},k),el('td',{},money(v)),el('td',{},pct(totCat?v/totCat*100:0)))));
+    root.append(el('div',{class:'tablewrap'},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Categoria'),el('th',{},'Valor'),el('th',{},'% das despesas lançadas'))),tbc,
+      el('tfoot',{},el('tr',{},el('td',{},'Total lançado'),el('td',{},money(totCat)),el('td',{},''))))));
+    const off=monthlyByYM()[CUR];
+    if(off&&off.despesa) root.append(el('div',{class:'note'},`Despesa oficial da planilha no mês: ${money(off.despesa)}. O detalhamento acima é o que está lançado em Caixa/Folha — conforme você lançar tudo, os dois convergem.`));
+  } else root.append(el('div',{class:'empty'},'Sem despesas lançadas neste mês. Lance em Caixa e Folha.'));
+  // export the recomputed P&L
+  root.append(el('div',{class:'toolbar'},el('button',{class:'btn ghost sm',onclick:()=>{
+    const all=ms.map(pnl); download('relatorio_mensal_'+fileStamp()+'.csv',toCSV(all,[
+      {key:'mKey',label:'mes'},{key:'receita'},{key:'estac'},{key:'lavagem'},{key:'despesa'},{key:'resultado'},
+      {label:'margem_%',get:r=>r.margem.toFixed(1)}])); toast('Relatório exportado ✓','ok');}},'⬇ Exportar P&L (CSV)')));
+};
+
+/* ---------- ANÁLISES (analytics — fully auto) ---------- */
+views.analises=(root)=>{
+  root.append(el('div',{class:'section-title'},el('h2',{},'Análises'),el('span',{class:'auto-badge'},'AUTO'),
+    el('span',{class:'hint'},'gráficos gerados automaticamente — nenhum dado é digitado aqui')));
+  const ms=monthsList(); const pls=ms.map(pnl);
+  // 1. revenue full history
+  root.append(el('div',{class:'grid two'},
+    chartCard('Receita mensal (histórico completo)',ms[0]+' → '+ms[ms.length-1],
+      barChart(pls.map(p=>({label:MONTHS[+p.mKey.slice(5)-1]+(p.mKey.slice(5)==='01'?"'"+p.mKey.slice(2,4):''),value:p.receita})),{fmt:money0,w:640,color:PAL[0]})),
+    chartCard('Resultado mensal',null,
+      barChart(pls.map(p=>({label:MONTHS[+p.mKey.slice(5)-1],value:p.resultado,color:p.resultado>=0?PAL[1]:PAL[5]})),{fmt:money0,w:640}))));
+  // 2. day of week pattern (avg revenue by weekday) across all data
+  const dow=Array(7).fill(0),dowN=Array(7).fill(0);
+  DB.daily.forEach(d=>{ const g=new Date(d.date+'T12:00:00').getDay(); const t=dayTotal(d); if(t>0){dow[g]+=t;dowN[g]++;} });
+  const dowAvg=dow.map((v,i)=>({label:WD[i].slice(0,3),value:dowN[i]?v/dowN[i]:0}));
+  // 3. payment method mix over time (stacked)
+  const last=ms.slice(-12),pl12=last.map(pnl);
+  // 4. expense categories (caixa saidas all-time)
+  const catTot={}; DB.caixa.filter(c=>c.tipo==='saida').forEach(c=>{catTot[c.cat||'Outros']=(catTot[c.cat||'Outros']||0)+num(c.valor);});
+  const catArr=Object.entries(catTot).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value);
+  root.append(el('div',{class:'grid two',style:'margin-top:12px'},
+    chartCard('Faturamento médio por dia da semana','média de todos os dias operados',
+      barChart(dowAvg,{fmt:money0,color:PAL[0]})),
+    chartCard('Formas de pagamento (12 meses)','distribuição mensal',
+      stackedBars(last.map(m=>MONTHS[+m.slice(5)-1]),[
+        {name:'Dinheiro',color:PAL[1],values:pl12.map(p=>p.byMethod.dinheiro)},
+        {name:'Pix',color:PAL[0],values:pl12.map(p=>p.byMethod.pix)},
+        {name:'Débito',color:PAL[2],values:pl12.map(p=>p.byMethod.debito)},
+        {name:'Crédito',color:PAL[3],values:pl12.map(p=>p.byMethod.credito)},
+      ],{fmt:money0}),
+      legend([{label:'Dinheiro',color:PAL[1]},{label:'Pix',color:PAL[0]},{label:'Débito',color:PAL[2]},{label:'Crédito',color:PAL[3]}]))));
+  root.append(el('div',{class:'grid two',style:'margin-top:12px'},
+    chartCard('Despesas por categoria','histórico do Caixa',
+      catArr.length?donut(catArr.slice(0,7).map((c,i)=>({...c,color:PAL[i%PAL.length]})),{center:money(sum(catArr,c=>c.value)),sub:'total'}):el('div',{class:'empty'},'sem dados'),
+      legend(catArr.slice(0,7).map((c,i)=>({label:c.label,color:PAL[i%PAL.length]})))),
+    chartCard('Lavagens por mês','quantidade de carros lavados',
+      barChart(last.map(m=>({label:MONTHS[+m.slice(5)-1],value:sum(DB.washes.filter(w=>ym(w.data)===m),washQ)})),{fmt:v=>Math.round(v),color:PAL[4]}))));
+  // 5. top wash clients & seasonality
+  const cli={}; DB.washes.forEach(w=>{ if(w.cliente){cli[w.cliente]=(cli[w.cliente]||0)+1;} });
+  const topCli=Object.entries(cli).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value).slice(0,8);
+  const season=Array(12).fill(0),seasonN=Array(12).fill(0);
+  pls.forEach(p=>{const mo=+p.mKey.slice(5)-1;season[mo]+=p.receita;seasonN[mo]++;});
+  root.append(el('div',{class:'grid two',style:'margin-top:12px'},
+    chartCard('Sazonalidade','receita média por mês do ano',
+      barChart(MONTHS.map((m,i)=>({label:m,value:seasonN[i]?season[i]/seasonN[i]:0})),{fmt:money0,w:640,color:PAL[2]})),
+    chartCard('Clientes que mais lavam','top 8 por nº de lavagens',
+      topCli.length?barChart(topCli.map(c=>({label:c.label.split(' ')[0],value:c.value})),{fmt:v=>Math.round(v),w:640,color:PAL[3]}):el('div',{class:'empty'},'sem dados'))));
+  // KPIs summary
+  const tReceita=sum(pls,p=>p.receita),tResult=sum(pls,p=>p.resultado);
+  root.append(el('div',{class:'grid kpi',style:'margin-top:14px'},
+    el('div',{class:'card kpi'},el('h3',{},'Receita acumulada'),el('div',{class:'val'},money(tReceita))),
+    el('div',{class:'card kpi'},el('h3',{},'Lucro acumulado'),el('div',{class:'val green'},money(tResult))),
+    el('div',{class:'card kpi'},el('h3',{},'Margem média'),el('div',{class:'val'},pct(tReceita?tResult/tReceita*100:0))),
+    el('div',{class:'card kpi'},el('h3',{},'Meses operados'),el('div',{class:'val'},pls.length)),
+    el('div',{class:'card kpi'},el('h3',{},'Total lavagens'),el('div',{class:'val'},sum(DB.washes,washQ)),el('div',{class:'sub'},DB.washes.length+' registros')),
+    el('div',{class:'card kpi'},el('h3',{},'Melhor mês'),el('div',{class:'val'},money(Math.max(...pls.map(p=>p.receita)))),
+      el('div',{class:'sub'},(()=>{const b=pls.reduce((a,c)=>c.receita>a.receita?c:a,pls[0]);return MONTHS_FULL[+b.mKey.slice(5)-1]+' '+b.mKey.slice(0,4);})())),
+  ));
+};
+
+/* ---------- INVESTIMENTO (setup costs) ---------- */
+views.investimento=(root)=>{
+  root.append(el('div',{class:'section-title'},el('h2',{},'Investimento & Implantação'),el('span',{class:'hint'},'custos de obra e montagem')));
+  const fontes=[...new Set(DB.invest.map(i=>i.fonte))];
+  const tGeral=sum(DB.invest,i=>num(i.valor));
+  root.append(el('div',{class:'grid kpi'},
+    el('div',{class:'card kpi'},el('h3',{},'Investimento total'),el('div',{class:'val'},money(tGeral))),
+    ...fontes.map(fz=>el('div',{class:'card kpi'},el('h3',{},fz),el('div',{class:'val'},money(sum(DB.invest.filter(i=>i.fonte===fz),i=>num(i.valor)))))),
+  ));
+  // add / edit investment item
+  const edi=EDITING.invest?DB.invest.find(i=>i.id===EDITING.invest):null;
+  if(edi)root.append(editBanner('invest','item'));
+  const fi=el('form',{class:'entry',onsubmit:e=>{e.preventDefault();
+    const rec={fonte:$('[name=ifonte]',fi).value||'Outros',item:$('[name=iitem]',fi).value,detalhe:$('[name=idet]',fi).value,
+      resp:$('[name=iresp]',fi).value,data:$('[name=idata]',fi).value,status:$('[name=istatus]',fi).value,valor:num($('[name=ivalor]',fi).value)};
+    if(edi){ Object.assign(edi,rec); EDITING.invest=null; toast('Item atualizado ✓','ok'); }
+    else { DB.invest.push({id:uid(),...rec}); toast('Item adicionado ✓','ok'); }
+    save();render();}},
+    el('label',{},'Fonte',el('input',{name:'ifonte',list:'ifontes',value:edi?edi.fonte:(fontes[0]||'')})),
+    el('label',{},'Item',el('input',{name:'iitem',value:edi?edi.item:'',required:'1'})),
+    el('label',{},'Detalhe',el('input',{name:'idet',value:edi?edi.detalhe:''})),
+    el('label',{},'Resp.',el('input',{name:'iresp',value:edi?edi.resp:''})),
+    el('label',{},'Data',el('input',{name:'idata',value:edi?edi.data:'',placeholder:'AAAA-MM-DD'})),
+    el('label',{},'Status',el('input',{name:'istatus',value:edi?edi.status:''})),
+    el('label',{},'Valor',el('input',{type:'number',step:'0.01',name:'ivalor',value:edi?edi.valor:''})),
+    el('div',{class:'actions'},el('button',{class:'btn'},edi?'Salvar alteração':'Adicionar item')));
+  const dli=el('datalist',{id:'ifontes'}); fontes.forEach(fz=>dli.append(el('option',{value:fz}))); fi.append(dli);
+  root.append(fi);
+  fontes.forEach(fz=>{ const items=DB.invest.filter(i=>i.fonte===fz);
+    root.append(el('h3',{style:'margin-top:16px'},fz+' — '+items.length+' itens'));
+    const tb=el('tbody'); items.forEach(i=>tb.append(el('tr',{},
+      el('td',{},i.item),el('td',{},i.detalhe||''),el('td',{},i.resp||''),el('td',{},i.data||''),
+      el('td',{},i.status||''),el('td',{},money(i.valor)),
+      el('td',{},el('span',{class:'rowact'},editBtn('invest',i.id),el('button',{class:'del',onclick:()=>confirmModal('Excluir','Remover item?',()=>{
+        DB.invest=DB.invest.filter(x=>x.id!==i.id);save();render();})},'×'))))));
+    root.append(el('div',{class:'tablewrap'+(items.length>20?' tall':'')},el('table',{},el('thead',{},el('tr',{},
+      el('th',{},'Item'),el('th',{},'Detalhe'),el('th',{},'Resp.'),el('th',{},'Data'),el('th',{},'Status'),el('th',{},'Valor'),el('th',{},''))),tb,
+      el('tfoot',{},el('tr',{},el('td',{},'Total'),el('td',{},''),el('td',{},''),el('td',{},''),el('td',{},''),el('td',{},money(sum(items,i=>num(i.valor)))),el('td',{},''))))));
+  });
+  // Obra Capitaneo extras (recent parking extras)
+  if(DB.obra.length){ root.append(el('h3',{style:'margin-top:16px'},'Obra Capitaneo — extras pátio ('+DB.obra.length+' registros · '+money(sum(DB.obra,o=>num(o.valor)))+')'));
+    const tb=el('tbody'); DB.obra.forEach(o=>tb.append(el('tr',{},el('td',{},o.placa),el('td',{},o.data),el('td',{},money(o.valor)))));
+    root.append(el('div',{class:'tablewrap tall'},el('table',{},el('thead',{},el('tr',{},el('th',{},'Placa'),el('th',{},'Data'),el('th',{},'Valor'))),tb))); }
+};
+
+/* ---------- PROPOSTAS (calculators) ---------- */
+views.propostas=(root)=>{
+  root.append(el('div',{class:'section-title'},el('h2',{},'Propostas & Tabela de Preços'),el('span',{class:'hint'},'simuladores')));
+  // Mensalista pátio calculator
+  const box=el('div',{class:'card'});
+  box.append(el('h3',{},'Pacote mensalista (vagas fixas)'));
+  const c1=el('form',{class:'entry',style:'box-shadow:none;border:none;padding:0',onsubmit:e=>e.preventDefault()},
+    el('label',{},'Nº de vagas',el('input',{type:'number',id:'pv_vagas',value:5,oninput:calcVagas})),
+    el('label',{},'Diária (R$)',el('input',{type:'number',id:'pv_diaria',value:35,oninput:calcVagas})),
+    el('label',{},'Dias úteis/mês',el('input',{type:'number',id:'pv_dias',value:22,oninput:calcVagas})),
+    el('label',{},'Desconto %',el('input',{type:'number',id:'pv_desc',value:40,oninput:calcVagas})));
+  box.append(c1); box.append(el('div',{class:'note',id:'pv_out'}));
+  root.append(box);
+  function calcVagas(){ const v=num($('#pv_vagas').value),d=num($('#pv_diaria').value),du=num($('#pv_dias').value),de=num($('#pv_desc').value);
+    const cheio=v*d*du, comDesc=cheio*(1-de/100);
+    $('#pv_out').innerHTML=`Mensal cheio: <b>${money(cheio)}</b> · com desconto ${de}%: <b class="calc-out">${money(comDesc)}</b> · por carro: <b>${money(comDesc/(v||1))}</b>`; }
+  // Lavagem package calculator (KEYENCE style)
+  const box2=el('div',{class:'card',style:'margin-top:12px'});
+  box2.append(el('h3',{},'Pacote de lavagens (empresa)'));
+  const c2=el('form',{class:'entry',style:'box-shadow:none;border:none;padding:0',onsubmit:e=>e.preventDefault()},
+    el('label',{},'Tipo',el('select',{id:'lv_tipo',onchange:calcLav},el('option',{value:54.9},'Completa (R$54,90)'),el('option',{value:69.9},'Premium (R$69,90)'))),
+    el('label',{},'Lavagens/mês',el('input',{type:'number',id:'lv_qt',value:40,oninput:calcLav})),
+    el('label',{},'Preço pacote (unit.)',el('input',{type:'number',step:'0.01',id:'lv_pac',value:52,oninput:calcLav})));
+  box2.append(c2); box2.append(el('div',{class:'note',id:'lv_out'}));
+  root.append(box2);
+  function calcLav(){ const tab=num($('#lv_tipo').value),qt=num($('#lv_qt').value),pac=num($('#lv_pac').value);
+    const cheio=tab*qt, comPac=pac*qt, econ=cheio-comPac;
+    $('#lv_out').innerHTML=`Tabela cheia: <b>${money(cheio)}</b> · pacote: <b class="calc-out">${money(comPac)}</b> · desconto cliente: <b>${money(econ)}</b> (${pct(cheio?econ/cheio*100:0)})`; }
+  calcVagas(); calcLav();
+  root.append(el('div',{class:'note',style:'margin-top:12px'},'As propostas históricas (Sulgás, KEYENCE, 5–8 carros) estão preservadas no backup. Estes simuladores reproduzem a lógica de preços para novas negociações.'));
+};
+
+/* ---------- DADOS (import/export/backup) ---------- */
+const DATASETS={
+  diario:{label:'Diário (receita)',arr:()=>DB.daily,cols:[{key:'date'},...ALL_DAILY.map(c=>({key:c.key}))],
+    imp:(o)=>({id:uid(),date:o.date,dinheiro:num(o.dinheiro),pix:num(o.pix),debito:num(o.debito),credito:num(o.credito),
+      mensalistas:num(o.mensalistas),convenios:num(o.convenios),sulgas:num(o.sulgas),profes:num(o.profes),lavagem:num(o.lavagem)}),key:'daily',uniq:'date'},
+  caixa:{label:'Caixa',arr:()=>DB.caixa,cols:[{key:'tipo'},{key:'data'},{key:'valor'},{key:'cat'},{key:'obs'}],
+    imp:o=>({id:uid(),tipo:o.tipo||'saida',data:o.data,valor:num(o.valor),cat:o.cat||'Outros',obs:o.obs||''}),key:'caixa'},
+  washes:{label:'Lavagens',arr:()=>DB.washes,cols:[{key:'data'},{key:'tipo'},{key:'placa'},{key:'servico'},{key:'qtd'},{key:'valor'},{key:'ticket'},{key:'cliente'}],
+    imp:o=>{const w={id:uid(),data:o.data,placa:o.placa,servico:o.servico,qtd:Math.max(1,Math.round(num(o.qtd))||1),valor:num(o.valor),ticket:o.ticket,cliente:o.cliente,tipo:o.tipo}; w.tipo=w.tipo||washTipo(w); return w;},key:'washes'},
+  plates:{label:'Cadastro de placas',arr:()=>DB.plates,cols:[{key:'placa'},{key:'modelo'},{key:'cor'},{key:'ano'},{key:'nome'}],
+    imp:o=>({placa:o.placa,modelo:o.modelo,cor:o.cor,ano:o.ano,nome:o.nome}),key:'plates'},
+  payroll:{label:'Salários',arr:()=>DB.payroll,cols:[{key:'nome'},{key:'comp'},{key:'periodo'},{key:'dias_trab'},{key:'rs_dia'},{key:'total1'},{key:'total_hx'},{key:'atividade'},{key:'comr'},{key:'comissao'},{key:'extra'},{key:'descontos'},{key:'total_final'},{key:'data_pgto'},{key:'obs'}],
+    imp:o=>({id:uid(),...o,dias_trab:num(o.dias_trab),rs_dia:num(o.rs_dia),total1:num(o.total1),total_hx:num(o.total_hx),comr:num(o.comr),comissao:num(o.comissao),extra:num(o.extra),descontos:num(o.descontos),total_final:num(o.total_final)}),key:'payroll'},
+  vt:{label:'Vale-Transporte',arr:()=>DB.vt,cols:[{key:'nome'},{key:'comp'},{key:'periodo'},{key:'dias'},{key:'rs_dia'},{key:'total'},{key:'data_pgto'}],
+    imp:o=>({id:uid(),nome:o.nome,comp:o.comp,periodo:o.periodo,dias:num(o.dias),rs_dia:num(o.rs_dia),total:num(o.total),data_pgto:o.data_pgto}),key:'vt'},
+};
+views.dados=(root)=>{
+  root.append(el('div',{class:'section-title'},el('h2',{},'Dados & Backup'),el('span',{class:'hint'},'tudo fica local — CSV é o seu arquivo')));
+  root.append(el('div',{class:'card',style:'border-color:var(--accent);margin-bottom:12px'},
+    el('h3',{},'Versão dos dados (neste aparelho)'),
+    el('div',{style:'font-size:21px;font-weight:800'},'🕒 '+fmtDT(DB.meta&&DB.meta.updatedAt)),
+    el('div',{style:'color:var(--muted);font-size:12.5px;margin-top:3px'},'última alteração — compare com os outros aparelhos pra saber qual é a versão mais nova'),
+    (DB.meta&&DB.meta.exportedAt)?el('div',{style:'color:var(--muted);font-size:12.5px;margin-top:2px'},'último backup exportado: '+fmtDT(DB.meta.exportedAt)):null));
+  root.append(el('div',{class:'note'},'📱 Para usar no celular e no PC: exporte o backup completo num aparelho e importe no outro. Os dados ficam só no seu dispositivo, nada vai pra internet. O nome do arquivo já vem com data e hora.'));
+  // full backup
+  root.append(el('div',{class:'card',style:'margin-top:12px'},el('h3',{},'Backup completo (JSON)'),
+    el('div',{class:'toolbar'},
+      el('button',{class:'btn',onclick:()=>{ DB.meta=DB.meta||{}; DB.meta.exportedAt=new Date().toISOString(); persist();
+        download('anita_backup_'+fileStamp()+'.json',JSON.stringify(DB),'application/json'); toast('Backup salvo ✓','ok'); }},'⬇ Exportar backup'),
+      el('button',{class:'btn ghost',onclick:()=>pickFile('.json,application/json',(txt)=>{ let d;
+        try{ d=JSON.parse(stripBOM(txt)); }catch(e){ toast('Arquivo não é um backup válido (.json)','err'); return; }
+        if(!d||typeof d!=='object'||!('daily'in d)){ toast('Backup sem os dados esperados','err'); return; }
+        const inc=d.meta&&d.meta.updatedAt, cur=DB.meta&&DB.meta.updatedAt;
+        const older=inc&&cur&&new Date(inc)<new Date(cur);
+        let msg='Substitui TODOS os dados deste aparelho.'+(inc?(' Backup de '+fmtDT(inc)+'.'):'');
+        if(older)msg+=' ⚠ Esse backup é MAIS ANTIGO que os dados atuais ('+fmtDT(cur)+'). Restaurar mesmo assim?';
+        confirmModal('Restaurar backup',msg,()=>{
+          Object.keys(DB).forEach(k=>delete DB[k]); Object.assign(DB,d);
+          DB.meta=DB.meta||{}; if(!DB.meta.updatedAt)DB.meta.updatedAt=new Date().toISOString();
+          persist(); render(); fillMonthSel(); toast('Backup de '+fmtDT(DB.meta.updatedAt)+' restaurado ✓','ok'); }); })},'⬆ Restaurar backup'))));
+  // per dataset CSV
+  root.append(el('div',{class:'card',style:'margin-top:12px'},el('h3',{},'Tabelas em CSV (Excel/Sheets)'),
+    el('div',{class:'grid two',style:'margin-top:8px'},...Object.entries(DATASETS).map(([id,ds])=>
+      el('div',{style:'display:flex;align-items:center;gap:8px;justify-content:space-between;border:1px solid var(--line);border-radius:9px;padding:8px 11px'},
+        el('span',{},ds.label+' ',el('span',{class:'tag'},ds.arr().length)),
+        el('span',{class:'rowact'},
+          el('button',{class:'edit',onclick:()=>{download(id+'_'+fileStamp()+'.csv',toCSV(ds.arr(),ds.cols));toast('Exportado ✓','ok');}},'⬇ CSV'),
+          el('button',{class:'edit',onclick:()=>importCSV(id)},'⬆ Importar')))))));
+  // danger
+  root.append(el('div',{class:'card',style:'margin-top:12px;border-color:var(--red)'},el('h3',{},'Zona de risco'),
+    el('div',{class:'toolbar'},
+      el('button',{class:'btn ghost sm',onclick:()=>confirmModal('Recarregar planilha original','Substituir tudo pelos dados originais importados da planilha?',()=>{seedFromWorkbook();render();fillMonthSel();toast('Recarregado da planilha','ok');})},'↺ Recarregar dados da planilha'),
+      el('button',{class:'btn danger sm',onclick:()=>confirmModal('Apagar tudo','Apagar TODOS os dados deste dispositivo? (faça backup antes)',()=>{localStorage.removeItem(KEY);location.reload();})},'🗑 Apagar tudo'))));
+  root.append(el('div',{class:'note',style:'margin-top:10px'},'Dados originais importados da planilha em '+(DB.meta&&DB.meta.seededAt?new Date(DB.meta.seededAt).toLocaleDateString('pt-BR'):'—')+'.'));
+};
+function importCSV(id){ const ds=DATASETS[id]; pickFile('.csv',(txt)=>{ try{ const rows=parseCSV(txt).map(ds.imp);
+  let added=0; if(ds.uniq){ rows.forEach(r=>{ const ex=DB[ds.key].find(x=>x[ds.uniq]===r[ds.uniq]);
+      if(ex)Object.assign(ex,r); else {DB[ds.key].push(r);added++;} }); }
+    else { DB[ds.key].push(...rows); added=rows.length; }
+  save(); render(); fillMonthSel(); toast(rows.length+' linhas importadas ('+added+' novas) ✓','ok'); }
+  catch(e){ console.error(e); toast('Erro ao importar CSV','err'); } }); }
+
+function csvBar(id){ const ds=DATASETS[id]; if(!ds)return el('span');
+  return el('div',{class:'toolbar'},el('span',{class:'spacer'}),
+    el('button',{class:'btn ghost sm',onclick:()=>{download(id+'_'+fileStamp()+'.csv',toCSV(ds.arr(),ds.cols));toast('Exportado ✓','ok');}},'⬇ CSV'),
+    el('button',{class:'btn ghost sm',onclick:()=>importCSV(id)},'⬆ Importar CSV')); }
+
+/* ===================================================================
+   ROUTER + INIT
+   =================================================================== */
+const TABS=[['dashboard','Dashboard'],['diario','Diário'],['caixa','Caixa'],['lavagem','Lavagem'],
+  ['folha','Folha'],['relatorios','Relatórios'],['analises','Análises'],['investimento','Investimento'],
+  ['propostas','Propostas'],['dados','Dados']];
+function goto(r){ ROUTE=r; $$('#tabs button').forEach(b=>b.classList.toggle('active',b.dataset.r===r));
+  $$('.view').forEach(v=>v.classList.toggle('active',v.id==='view-'+r));
+  $('#monthWrap').style.display=monthScoped()?'flex':'none';
+  render(); window.scrollTo(0,0); location.hash=r; }
+
+function build(){
+  const app=el('div',{class:'app'});
+  // topbar + tabs as ONE sticky unit (avoids safe-area offset overlap on iOS)
+  const header=el('header',{class:'topbar'},
+    el('div',{class:'brand'},
+      el('div',{class:'logo'},'🅿️ Anita ',el('small',{},'Garibaldi')),
+      el('div',{class:'upd',id:'updStamp'})),
+    el('div',{class:'month',id:'monthWrap'},
+      el('select',{id:'monthSel',onchange:e=>{CUR=e.target.value;render();}})));
+  const nav=el('nav',{class:'tabs',id:'tabs'});
+  TABS.forEach(([r,label])=>nav.append(el('button',{'data-r':r,onclick:()=>goto(r)},label)));
+  app.append(el('div',{class:'stickytop'},header,nav));
+  // views
+  const main=el('main',{}); TABS.forEach(([r])=>main.append(el('section',{class:'view',id:'view-'+r}))); app.append(main);
+  document.body.append(app);
+  document.body.append(el('div',{id:'toast'}));
+  document.body.append(el('div',{class:'modal',id:'modal'}));
+}
+
+window.addEventListener('DOMContentLoaded',()=>{
+  load(); build(); ensureCur(); fillMonthSel();
+  const start=(location.hash||'#dashboard').slice(1);
+  goto(TABS.find(t=>t[0]===start)?start:'dashboard');
+});
+
+// expose for QA/testing
+window.__anita={DB,pnl,monthsList,dayTotal,num,parseCSV,toCSV,seedFromWorkbook,commissionFor,lavagemRevenue,caixaBalance,
+  washQ,washTotal,priceOf,washTipo,buildEmployees,empOf,commissionRate,commissionAuto,commissionDetail,get DATASETS(){return DATASETS;},save,load};
+</script>
+</body>
+</html>
